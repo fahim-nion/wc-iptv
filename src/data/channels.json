@@ -1,45 +1,2025 @@
 {
-  "updatedAt": "2026-12-08T20:06:26.152Z",
+  "updatedAt": "2026-12-08T20:16:11.537Z",
   "channels": [
     {
-      "id": "live-620e27c648",
-      "title": "BARCELONA VS MAN CITY [SERVER 1 - HD]",
+      "id": "live-70b9f5994c",
+      "title": "MAN UNITED VS RB LEIPZIG [SERVER 1 - HD]",
       "status": "live",
       "source": "futbolx",
-      "streamUrl": "https://jk.futbolx.ryzn.pro/mci/index.m3u8?token=233fafc81026ad7c119da410ecdba6c27584374f-b76d326894f660e6d8f3000f1a66b7b1-1796760823-1796759623&remote=no_check_ip",
+      "streamUrl": "https://hej.futbolx.ryzn.pro/mun/index.m3u8?token=af953f660ddf518c649f4c84a8263c7d54ae0fdf-ec0f36de2c55d6abf8af11859e458cb3-1796761446-1796760246&remote=no_check_ip",
       "type": "HLS",
       "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.164Z"
+      "crawledAt": "2026-12-08T20:10:56.603Z"
     },
     {
-      "id": "live-55b5b2de0b",
-      "title": "VILLARREAL VS SABAH [SERVER 1 - HQ STREAM 1]",
+      "id": "live-bd3510b24f",
+      "title": "BAYERN MUNICH VS SLAVIA PRAGUE [SERVER 1 - HD]",
       "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/villarreal-vs-sabah-fk-stream-1",
-      "type": "IFRAME",
+      "source": "futbolx",
+      "streamUrl": "https://hej.futbolx.ryzn.pro/bay/index.m3u8?token=5642588e7dad9de96cf3f1957a860df267de2fe7-08923277b55877f6ee377a67e4927de0-1796761451-1796760251&remote=no_check_ip",
+      "type": "HLS",
       "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.177Z"
+      "crawledAt": "2026-12-08T20:10:56.872Z"
     },
     {
-      "id": "live-60f6f25e19",
-      "title": "VILLARREAL VS SABAH [SERVER 2 - HQ SPAIN]",
+      "id": "live-44181f28d3",
+      "title": "ROMA VS SPORTING CP [SERVER 1 - STREAM 1]",
       "status": "live",
       "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/villarreal-vs-sabah-fk-stream-2",
+      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-1",
       "type": "IFRAME",
       "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.178Z"
+      "crawledAt": "2026-12-08T20:10:56.873Z"
     },
     {
-      "id": "live-7b49aa5ee9",
-      "title": "VILLARREAL VS SABAH [SERVER 3 - HQ GERMANY]",
+      "id": "live-c5e5c67481",
+      "title": "ROMA VS SPORTING CP [SERVER 2 - HQ STREAM 2]",
       "status": "live",
       "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/villarreal-vs-sabah-fk-stream-3",
+      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-2",
       "type": "IFRAME",
       "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.180Z"
+      "crawledAt": "2026-12-08T20:10:56.874Z"
+    },
+    {
+      "id": "live-fbbe245815",
+      "title": "ROMA VS SPORTING CP [SERVER 3 - HQ STREAM 3]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-3",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.875Z"
+    },
+    {
+      "id": "live-7421d19ea0",
+      "title": "ROMA VS SPORTING CP [SERVER 4 - HQ STREAM 4]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-4",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.876Z"
+    },
+    {
+      "id": "live-484945b9df",
+      "title": "ROMA VS SPORTING CP [SERVER 5 - HQ ITALY]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-5",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.877Z"
+    },
+    {
+      "id": "live-2278de3a65",
+      "title": "ROMA VS SPORTING CP [SERVER 6 - HQ PORTUGAL]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-6",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.877Z"
+    },
+    {
+      "id": "live-7c87b13fab",
+      "title": "ROMA VS SPORTING CP [SERVER 7 - STREAM 7]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-7",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.878Z"
+    },
+    {
+      "id": "live-e7a1b0421a",
+      "title": "ROMA VS SPORTING CP [SERVER 8 - STREAM 8]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-8",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.878Z"
+    },
+    {
+      "id": "live-d82ce2fa26",
+      "title": "ROMA VS SPORTING CP [SERVER 9 - ITALY]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-9",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.879Z"
+    },
+    {
+      "id": "live-b161545a3f",
+      "title": "ROMA VS SPORTING CP [SERVER 10 - PORTUGAL]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-10",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.879Z"
+    },
+    {
+      "id": "live-1c7a079933",
+      "title": "SERBIA W VS SWEDEN W [SERVER 1 - STREAM 1]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/serbia-w-vs-sweden-w-stream-1",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.880Z"
+    },
+    {
+      "id": "live-cf0ca3649b",
+      "title": "SERBIA W VS SWEDEN W [SERVER 2 - STREAM 2]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/serbia-w-vs-sweden-w-stream-2",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.885Z"
+    },
+    {
+      "id": "live-61d3ca2fa2",
+      "title": "SERBIA W VS SWEDEN W [SERVER 3 - STREAM 3]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/serbia-w-vs-sweden-w-stream-3",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.886Z"
+    },
+    {
+      "id": "live-6075d5d481",
+      "title": "ALDERSHOT TOWN VS ALTRINCHAM [SERVER 1 - STREAM 1]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/aldershot-town-vs-altrincham-stream-1",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.887Z"
+    },
+    {
+      "id": "live-bd01faca1f",
+      "title": "ALDERSHOT TOWN VS ALTRINCHAM [SERVER 2 - HQ STREAM 2]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/aldershot-town-vs-altrincham-stream-2",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.888Z"
+    },
+    {
+      "id": "live-3463852d98",
+      "title": "ALDERSHOT TOWN VS ALTRINCHAM [SERVER 3 - STREAM 3]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/aldershot-town-vs-altrincham-stream-3",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.888Z"
+    },
+    {
+      "id": "live-415f92d34f",
+      "title": "DAGENHAM & REDBRIDGE VS DORKING [SERVER 1 - STREAM 1]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/dagenham-redbridge-vs-dorking-stream-1",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.889Z"
+    },
+    {
+      "id": "live-856d82965b",
+      "title": "DAGENHAM & REDBRIDGE VS DORKING [SERVER 2 - HQ STREAM 2]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/dagenham-redbridge-vs-dorking-stream-2",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.890Z"
+    },
+    {
+      "id": "live-3b178ee03d",
+      "title": "DAGENHAM & REDBRIDGE VS DORKING [SERVER 3 - STREAM 3]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/dagenham-redbridge-vs-dorking-stream-3",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.890Z"
+    },
+    {
+      "id": "live-7779affa5b",
+      "title": "EASTLEIGH VS AFC HORNCHURCH [SERVER 1 - STREAM 1]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/eastleigh-vs-afc-hornchurch-stream-1",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.891Z"
+    },
+    {
+      "id": "live-3543688f64",
+      "title": "EASTLEIGH VS AFC HORNCHURCH [SERVER 2 - HQ STREAM 2]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/eastleigh-vs-afc-hornchurch-stream-2",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.892Z"
+    },
+    {
+      "id": "live-e4a45b8e05",
+      "title": "EASTLEIGH VS AFC HORNCHURCH [SERVER 3 - STREAM 3]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/eastleigh-vs-afc-hornchurch-stream-3",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.892Z"
+    },
+    {
+      "id": "live-d285ac2744",
+      "title": "HARROGATE TOWN VS WOKING [SERVER 1 - STREAM 1]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/harrogate-town-vs-woking-stream-1",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.893Z"
+    },
+    {
+      "id": "live-2ecffe7a67",
+      "title": "HARROGATE TOWN VS WOKING [SERVER 2 - HQ STREAM 2]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/harrogate-town-vs-woking-stream-2",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.893Z"
+    },
+    {
+      "id": "live-d712914cd6",
+      "title": "HARROGATE TOWN VS WOKING [SERVER 3 - STREAM 3]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/harrogate-town-vs-woking-stream-3",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.894Z"
+    },
+    {
+      "id": "live-920c7411f1",
+      "title": "SOUTH SHIELDS VS SCARBOROUGH [SERVER 1 - HQ STREAM 1]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/south-shields-vs-scarborough-stream-1",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.895Z"
+    },
+    {
+      "id": "live-86cb34b734",
+      "title": "SOUTH SHIELDS VS SCARBOROUGH [SERVER 2 - STREAM 2]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/south-shields-vs-scarborough-stream-2",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.896Z"
+    },
+    {
+      "id": "live-3356d614cc",
+      "title": "SWANSEA CITY VS BOLTON WANDERERS [SERVER 1 - STREAM 1]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/swansea-city-vs-bolton-wanderers-stream-1",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.897Z"
+    },
+    {
+      "id": "live-c67941405d",
+      "title": "SWANSEA CITY VS BOLTON WANDERERS [SERVER 2 - STREAM 2]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/swansea-city-vs-bolton-wanderers-stream-2",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.897Z"
+    },
+    {
+      "id": "live-1c66d88b94",
+      "title": "BIRMINGHAM CITY VS WATFORD [SERVER 1 - STREAM 1]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/birmingham-city-vs-watford-stream-1",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.898Z"
+    },
+    {
+      "id": "live-0b61bc3240",
+      "title": "BIRMINGHAM CITY VS WATFORD [SERVER 2 - STREAM 2]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/birmingham-city-vs-watford-stream-2",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.899Z"
+    },
+    {
+      "id": "live-caceb859a6",
+      "title": "BIRMINGHAM CITY VS WATFORD [SERVER 3 - STREAM 3]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/birmingham-city-vs-watford-stream-3",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.900Z"
+    },
+    {
+      "id": "live-cdd9dbe176",
+      "title": "WEST HAM UNITED VS MIDDLESBROUGH [SERVER 1 - HQ STREAM 1]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/west-ham-united-vs-middlesbrough-stream-1",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.902Z"
+    },
+    {
+      "id": "live-12f8490f37",
+      "title": "WEST HAM UNITED VS MIDDLESBROUGH [SERVER 2 - HQ STREAM 2]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/west-ham-united-vs-middlesbrough-stream-2",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.903Z"
+    },
+    {
+      "id": "live-da4896739c",
+      "title": "WEST HAM UNITED VS MIDDLESBROUGH [SERVER 3 - STREAM 3]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/west-ham-united-vs-middlesbrough-stream-3",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.906Z"
+    },
+    {
+      "id": "live-aea45b09e2",
+      "title": "TENERIFE VS LONDON LIONS [SERVER 1 - HQ STREAM 1]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/tenerife-vs-london-lions-stream-1",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.908Z"
+    },
+    {
+      "id": "live-f50b1d38ac",
+      "title": "TENERIFE VS LONDON LIONS [SERVER 2 - STREAM 2]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/tenerife-vs-london-lions-stream-2",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.909Z"
+    },
+    {
+      "id": "live-4284c77a42",
+      "title": "VECHTA VS CHOLET [SERVER 1 - STREAM 1]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/vechta-vs-cholet-stream-1",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.910Z"
+    },
+    {
+      "id": "live-6d3eed17c6",
+      "title": "VECHTA VS CHOLET [SERVER 2 - HQ STREAM 2]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/vechta-vs-cholet-stream-2",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.911Z"
+    },
+    {
+      "id": "live-826ce1e326",
+      "title": "VECHTA VS CHOLET [SERVER 3 - STREAM 3]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/vechta-vs-cholet-stream-3",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.912Z"
+    },
+    {
+      "id": "live-4f2c3ceb43",
+      "title": "PAOK VS KK BOSNA [SERVER 1 - HQ GREECE]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/paok-vs-kk-bosna-stream-1",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.913Z"
+    },
+    {
+      "id": "live-b321a9e52d",
+      "title": "PAOK VS KK BOSNA [SERVER 2 - GREECE]",
+      "status": "live",
+      "source": "livelive24",
+      "streamUrl": "https://sportsframe.me/a/paok-vs-kk-bosna-stream-2",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.914Z"
+    },
+    {
+      "id": "live-a659122e0a",
+      "title": "VIKING VS. FEYENOORD ROTTERDAM SERVER 1 [HD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/vfk-fey",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.915Z"
+    },
+    {
+      "id": "live-5da3e744a4",
+      "title": "VIKING VS. FEYENOORD ROTTERDAM SERVER 2 [SD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/vfk-fey_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.915Z"
+    },
+    {
+      "id": "live-c02fd52b08",
+      "title": "VILLARREAL VS. SABAH SERVER 1 [HD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/vil-sab",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.916Z"
+    },
+    {
+      "id": "live-5ef8634302",
+      "title": "VILLARREAL VS. SABAH SERVER 2 [SD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/vil-sab_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.916Z"
+    },
+    {
+      "id": "live-ee3b953208",
+      "title": "THE GOLAZO SHOW SERVER 1 [HD | PARAMOUNT+]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/the-golazo-show-33589",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.917Z"
+    },
+    {
+      "id": "live-cd152564bd",
+      "title": "THE GOLAZO SHOW SERVER 2 [SD | PARAMOUNT+]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/the-golazo-show-33589_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.917Z"
+    },
+    {
+      "id": "live-7101fe8bf0",
+      "title": "AEK ATHENS VS. GALATASARAY SERVER 1 [HD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/aek-gal",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.918Z"
+    },
+    {
+      "id": "live-5001327525",
+      "title": "AEK ATHENS VS. GALATASARAY SERVER 2 [SD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/aek-gal_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.918Z"
+    },
+    {
+      "id": "live-6cd3cecb82",
+      "title": "ROMA VS. SPORTING CP SERVER 1 [HD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/roma-scp",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.919Z"
+    },
+    {
+      "id": "live-0b336c7098",
+      "title": "ROMA VS. SPORTING CP SERVER 2 [SD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/roma-scp_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.919Z"
+    },
+    {
+      "id": "live-ba417e77c0",
+      "title": "ASTON VILLA VS. PARIS SAINT GERMAIN SERVER 1 [HD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/avl-psg",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.920Z"
+    },
+    {
+      "id": "live-ae045e15ad",
+      "title": "ASTON VILLA VS. PARIS SAINT GERMAIN SERVER 2 [SD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/avl-psg_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.920Z"
+    },
+    {
+      "id": "live-1cab8ac4a6",
+      "title": "BARCELONA VS. MAN CITY SERVER 1 [HD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/bar-mci",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.921Z"
+    },
+    {
+      "id": "live-89f7a30c8c",
+      "title": "BARCELONA VS. MAN CITY SERVER 2 [SD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/bar-mci_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.921Z"
+    },
+    {
+      "id": "live-7e91170e8b",
+      "title": "BAYERN MUNICH VS. SLAVIA PRAGUE SERVER 1 [HD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/bay-slp",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.922Z"
+    },
+    {
+      "id": "live-4355e01ba5",
+      "title": "BAYERN MUNICH VS. SLAVIA PRAGUE SERVER 2 [SD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/bay-slp_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.922Z"
+    },
+    {
+      "id": "live-a20e65e0f3",
+      "title": "MAN UTD VS. RB LEIPZIG SERVER 1 [HD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/mun-rbl",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.923Z"
+    },
+    {
+      "id": "live-187a25007b",
+      "title": "MAN UTD VS. RB LEIPZIG SERVER 2 [SD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/mun-rbl_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.923Z"
+    },
+    {
+      "id": "live-471a5139c3",
+      "title": "NAPOLI VS. CLUB BRUGGE SERVER 1 [HD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/nap-bru",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.924Z"
+    },
+    {
+      "id": "live-79d6e2bea9",
+      "title": "NAPOLI VS. CLUB BRUGGE SERVER 2 [SD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/nap-bru_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.924Z"
+    },
+    {
+      "id": "live-6cb24bf93b",
+      "title": "NFL NETWORK SERVER 1 [HD | NFL NETWORK (ESPN)]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/nfl-network",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.925Z"
+    },
+    {
+      "id": "live-6dd623b681",
+      "title": "NFL NETWORK SERVER 2 [SD | NFL NETWORK (ESPN)]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/nfl-network_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.925Z"
+    },
+    {
+      "id": "live-248365fba2",
+      "title": "FOX FOOTY SERVER 1 [HD | KAYO]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-fox-footy",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.926Z"
+    },
+    {
+      "id": "live-ad0364ca32",
+      "title": "FOX FOOTY SERVER 2 [SD | KAYO]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-fox-footy_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.927Z"
+    },
+    {
+      "id": "live-45fdb764eb",
+      "title": "WILLOW SERVER 1 [HD | WILLOW]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-willow",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.927Z"
+    },
+    {
+      "id": "live-ad1063b18c",
+      "title": "WILLOW SERVER 2 [SD | WILLOW]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-willow_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.928Z"
+    },
+    {
+      "id": "live-0d08d7584e",
+      "title": "WILLOW SERVER 3 [HD | WILLOW 2]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-willow-2",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.928Z"
+    },
+    {
+      "id": "live-e751b147cf",
+      "title": "WILLOW SERVER 4 [SD | WILLOW 2]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-willow-2_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.929Z"
+    },
+    {
+      "id": "live-ff5cc2c800",
+      "title": "WILLOW SERVER 5 [HD | WILLOW SPORTS]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-willow-sports",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.932Z"
+    },
+    {
+      "id": "live-55780e7935",
+      "title": "WILLOW SERVER 6 [SD | WILLOW SPORTS]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-willow-sports_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.932Z"
+    },
+    {
+      "id": "live-3871cfc2a1",
+      "title": "FOX CRICKET SERVER 1 [HD | KAYO]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-fox-cricket",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.932Z"
+    },
+    {
+      "id": "live-ada3944b79",
+      "title": "FOX CRICKET SERVER 2 [SD | KAYO]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-fox-cricket_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.932Z"
+    },
+    {
+      "id": "live-74ff7a0d5c",
+      "title": "NHL NETWORK SERVER 1 [HD | NHL NETWORK]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/nhl-network-29780",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.933Z"
+    },
+    {
+      "id": "live-a197d1f683",
+      "title": "NHL NETWORK SERVER 2 [SD | NHL NETWORK]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/nhl-network-29780_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.933Z"
+    },
+    {
+      "id": "live-351f0f8316",
+      "title": "FOX LEAGUE SERVER 1 [HD | KAYO]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-fox-league",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.933Z"
+    },
+    {
+      "id": "live-26de88c6b5",
+      "title": "FOX LEAGUE SERVER 2 [SD | KAYO]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-fox-league_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.934Z"
+    },
+    {
+      "id": "live-f84821fbaf",
+      "title": "TENNIS CHANNEL SERVER 1 [HD | TENNIS CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/tennis-channel",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.934Z"
+    },
+    {
+      "id": "live-5213fca0dd",
+      "title": "TENNIS CHANNEL SERVER 2 [SD | TENNIS CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/tennis-channel_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.934Z"
+    },
+    {
+      "id": "live-6b7fad9faf",
+      "title": "24/7 SOUTH PARK SERVER 1 [HD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-south-park",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.935Z"
+    },
+    {
+      "id": "live-88394c1720",
+      "title": "24/7 SOUTH PARK SERVER 2 [SD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-south-park_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.935Z"
+    },
+    {
+      "id": "live-575b4e0e31",
+      "title": "24/7 COWS SERVER 1 [HD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-cows",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.935Z"
+    },
+    {
+      "id": "live-992b3b0b63",
+      "title": "24/7 COWS SERVER 2 [SD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-cows_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.936Z"
+    },
+    {
+      "id": "live-b67896d88e",
+      "title": "24/7 FAMILY GUY SERVER 1 [HD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-family-guy",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.936Z"
+    },
+    {
+      "id": "live-e6bd0565a6",
+      "title": "24/7 FAMILY GUY SERVER 2 [SD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-family-guy_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.936Z"
+    },
+    {
+      "id": "live-768f00de64",
+      "title": "24/7 THE SIMPSONS SERVER 1 [HD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-the-simpsons",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.937Z"
+    },
+    {
+      "id": "live-019232c3b9",
+      "title": "24/7 THE SIMPSONS SERVER 2 [SD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-the-simpsons_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.937Z"
+    },
+    {
+      "id": "live-aeabec081d",
+      "title": "24/7 SPONGEBOB SQUAREPANTS SERVER 1 [HD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-spongebob-squarepants",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.937Z"
+    },
+    {
+      "id": "live-8b59a67207",
+      "title": "24/7 SPONGEBOB SQUAREPANTS SERVER 2 [SD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-spongebob-squarepants_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.937Z"
+    },
+    {
+      "id": "live-b5c26b2629",
+      "title": "RALLY TV SERVER 1 [24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/rally-tv",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.942Z"
+    },
+    {
+      "id": "live-0ae80d18b3",
+      "title": "CNN SERVER 1 [HD | CNN]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/cnn-31729",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.943Z"
+    },
+    {
+      "id": "live-c37b0c440e",
+      "title": "CNN SERVER 2 [SD | CNN]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/cnn-31729_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.943Z"
+    },
+    {
+      "id": "live-ac2ad0e8f9",
+      "title": "FOX NEWS SERVER 1 [HD | FOX NEWS]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/fox-news-31730",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.944Z"
+    },
+    {
+      "id": "live-1b2e7f5626",
+      "title": "FOX NEWS SERVER 2 [SD | FOX NEWS]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/fox-news-31730_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:10:56.944Z"
+    },
+    {
+      "id": "live-bae87db847",
+      "title": "VIKING VS FEYENOORD ROTTERDAM [SERVER 1 - HD]",
+      "status": "live",
+      "source": "90minutes",
+      "streamUrl": "https://messi.damitv.st/live-hls/channel/ucl/2026-12-08/vfk-fey/playlist.m3u8?tk=RrQcmAIMrS498Fm1ZZe8nA&e=1796803788",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:11:00.353Z"
+    },
+    {
+      "id": "live-4b2e30657e",
+      "title": "VILLARREAL VS SABAH [SERVER 1 - HD]",
+      "status": "live",
+      "source": "90minutes",
+      "streamUrl": "https://messi.damitv.st/live-hls/channel/ucl/2026-12-08/vil-sab/playlist.m3u8?tk=RrQcmAIMrS498Fm1ZZe8nA&e=1796803788",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:11:00.827Z"
+    },
+    {
+      "id": "live-47ef8ea49c",
+      "title": "AEK ATHENS VS GALATASARAY [SERVER 1 - HD]",
+      "status": "live",
+      "source": "90minutes",
+      "streamUrl": "https://messi.damitv.st/live-hls/channel/ucl/2026-12-08/aek-gal/playlist.m3u8?tk=PVLmkq6tcmqrxCa1tjkvBg&e=1796803792",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:11:02.129Z"
+    },
+    {
+      "id": "live-78993d49e0",
+      "title": "ROMA VS SPORTING CP [SERVER 1 - HD]",
+      "status": "live",
+      "source": "90minutes",
+      "streamUrl": "https://messi.damitv.st/live-hls/channel/ucl/2026-12-08/roma-scp/playlist.m3u8?tk=PVLmkq6tcmqrxCa1tjkvBg&e=1796803792",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:11:03.447Z"
+    },
+    {
+      "id": "live-e75eaf35bf",
+      "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 1 - HD]",
+      "status": "live",
+      "source": "90minutes",
+      "streamUrl": "https://messi.damitv.st/live-hls/channel/ucl/2026-12-08/avl-psg/playlist.m3u8?tk=PVLmkq6tcmqrxCa1tjkvBg&e=1796803792",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:11:03.918Z"
+    },
+    {
+      "id": "live-c468b53785",
+      "title": "BARCELONA VS MAN CITY [SERVER 1 - HD]",
+      "status": "live",
+      "source": "90minutes",
+      "streamUrl": "https://messi.damitv.st/live-hls/channel/ucl/2026-12-08/bar-mci/playlist.m3u8?tk=b4N6N-Xkfskqm7JykY5EaA&e=1796803793",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:11:05.119Z"
+    },
+    {
+      "id": "live-a4d821224d",
+      "title": "BAYERN MUNICH VS SLAVIA PRAGUE [SERVER 1 - HD]",
+      "status": "live",
+      "source": "90minutes",
+      "streamUrl": "https://messi.damitv.st/live-hls/channel/ucl/2026-12-08/bay-slp/playlist.m3u8?tk=b4N6N-Xkfskqm7JykY5EaA&e=1796803793",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:11:06.445Z"
+    },
+    {
+      "id": "live-13691cd2ea",
+      "title": "MAN UTD VS RB LEIPZIG [SERVER 1 - HD]",
+      "status": "live",
+      "source": "90minutes",
+      "streamUrl": "https://messi.damitv.st/live-hls/channel/ucl/2026-12-08/mun-rbl/playlist.m3u8?tk=b4N6N-Xkfskqm7JykY5EaA&e=1796803793",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:11:07.771Z"
+    },
+    {
+      "id": "live-e42cc06e6e",
+      "title": "NAPOLI VS CLUB BRUGGE [SERVER 1 - HD]",
+      "status": "live",
+      "source": "90minutes",
+      "streamUrl": "https://messi.damitv.st/live-hls/channel/ucl/2026-12-08/nap-bru/playlist.m3u8?tk=O0DcBT78D8qgBtjtnzDBmw&e=1796803794",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:11:08.260Z"
+    },
+    {
+      "id": "live-9e9c8d801a",
+      "title": "AEK ATHENS VS GALATASARAY",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xWggiqKAYiBQj.m3u8?txSecret=3128349de2d51b511e477fdf1cffede8&txTime=6B1865D3&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:23.831Z"
+    },
+    {
+      "id": "live-0a82570b8e",
+      "title": "ASTON VILLA VS PARIS SAINT GERMAIN",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xWgBacnscQSTH.m3u8?txSecret=fd9060914d751d284cbc5b18e025b89a&txTime=6B1865D4&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:24.429Z"
+    },
+    {
+      "id": "live-5108b08ee1",
+      "title": "NAPOLI VS CLUB BRUGGE",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xXS1GexVfoqPu.m3u8?txSecret=e3037d473687f19fe5271b04c44bb081&txTime=6B1865D5&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:24.800Z"
+    },
+    {
+      "id": "live-38f8683adb",
+      "title": "BARCELONA VS MAN CITY",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xWg1oYpKqFzsy_md.m3u8?txSecret=d10b03934217fed03be7e3d9790b347e&txTime=6B1865D5&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:25.134Z"
+    },
+    {
+      "id": "live-38b2455d7a",
+      "title": "BAYERN MUNICH VS SLAVIA PRAHA",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xWg1PNXkZAvC7.m3u8?txSecret=cab66014a175a32efe9c296ad8e7f42a&txTime=6B1865D5&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:25.468Z"
+    },
+    {
+      "id": "live-8f74d236c8",
+      "title": "MAN UTD VS RB LEIPZIG",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xXS1ETUdByvF1_md.m3u8?txSecret=4c54ff0a27977be4ac58292717b2f1a2&txTime=6B1865D6&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:25.807Z"
+    },
+    {
+      "id": "live-63e7c720e1",
+      "title": "ROMA VS SPORTING CP",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xWgBRpsPh6mqh.m3u8?txSecret=ff46a93591590fe632ded6eed8d222c1&txTime=6B1865D6&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:26.127Z"
+    },
+    {
+      "id": "live-8d3f6576c2",
+      "title": "QUEENS PARK RANGERS VS WOLVERHAMPTON WANDERERS",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6MweZwSjBeuUVQiuDZ.m3u8?txSecret=ef64e03a15286772c37f37592ca3707d&txTime=6B1865D6&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:26.487Z"
+    },
+    {
+      "id": "live-8786dfd0c6",
+      "title": "WEST HAM UNITED VS MIDDLESBROUGH",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6MweZwSjBmVv6rCegF.m3u8?txSecret=76e0c7ebad5dfa2fda125721b6cc1b5c&txTime=6B1865D7&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:26.818Z"
+    },
+    {
+      "id": "live-fb38b35bb4",
+      "title": "WREXHAM VS CHARLTON ATHLETIC",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6MweZwSjBCXi3eouNo.m3u8?txSecret=ca343ff69896556ecc8849142f16cca7&txTime=6B1865D7&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:27.132Z"
+    },
+    {
+      "id": "live-a534f3d7d2",
+      "title": "MILLWALL VS SHEFFIELD UNITED",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6MweZwSjBh6xMtYpNT.m3u8?txSecret=c7741e1683ad1615d50fb99aad1ae1e6&txTime=6B1865D7&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:27.497Z"
+    },
+    {
+      "id": "live-db684e6f12",
+      "title": "WEST BROMWICH ALBION VS CARDIFF CITY",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6MweZwSjBEjBv8dpXh.m3u8?txSecret=2328c2b943021d50bde76c1e017298a3&txTime=6B1865D8&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:27.865Z"
+    },
+    {
+      "id": "live-7cfd38e20d",
+      "title": "BLACKBURN ROVERS VS NORWICH CITY",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6MweZwSjBaWWkT54um.m3u8?txSecret=4d3a706e5344e00db5eed801f5ffeb5c&txTime=6B1865D8&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:28.190Z"
+    },
+    {
+      "id": "live-1d97ea2941",
+      "title": "SWANSEA CITY VS BOLTON WANDERERS",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6MweZwSjBjJSENNjXM.m3u8?txSecret=b4019138c225b9bb43a56168fa78bb10&txTime=6B1865D8&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:28.557Z"
+    },
+    {
+      "id": "live-78086c9c9e",
+      "title": "BIRMINGHAM CITY VS WATFORD",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/sd-6MweZwSjBchzcvtz4f.m3u8?txSecret=2fbc5e81237584f637e47ec85b185261&txTime=6B1865D9&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:28.886Z"
+    },
+    {
+      "id": "live-b345d63ea9",
+      "title": "SAMPDORIA VS MODENA",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/sd-6MwarbSU4UBmqe6qe7.m3u8?txSecret=8ab078eb0fff26e1fe5d5541e59124d7&txTime=6B1865D9&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:29.211Z"
+    },
+    {
+      "id": "live-c2c186cea5",
+      "title": "AL AHLI VS SHABAB AL AHLI",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4TCU7ms5a8naoR.m3u8?txSecret=3f8d0052382b4d887890bc521671b2aa&txTime=6B1865D9&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:29.665Z"
+    },
+    {
+      "id": "live-dca3abe48e",
+      "title": "ROMA VS SPORTING CP [SERVER 1]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-327159_lhd.flv?txSecret=368bc91b283235e82301e00e548a7d94&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:39.064Z"
+    },
+    {
+      "id": "live-5acd50113b",
+      "title": "ROMA VS SPORTING CP [SERVER 2 - BLV BẢY]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-621843_lhd.flv?auth_key=1796764359-0-0-7d2206e2319474d626571c832e87ac72",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:39.727Z"
+    },
+    {
+      "id": "live-8270ee0ad9",
+      "title": "ROMA VS SPORTING CP [SERVER 3 - BLV XO]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-9912132_lhd.flv?txSecret=26b4ce1e90565d3421a8d33b52f44c72&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:40.633Z"
+    },
+    {
+      "id": "live-eb5c5085e0",
+      "title": "ROMA VS SPORTING CP [SERVER 4 - CANDY]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-632877_lhd.flv?txSecret=67677a195bbf8e605f28290bd7e5c919&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:41.218Z"
+    },
+    {
+      "id": "live-743760b885",
+      "title": "ROMA VS SPORTING CP [SERVER 5 - BLV WUKONG]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-511367_lhd.flv?txSecret=2042980646e4f58f670aa97e38860306&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:41.430Z"
+    },
+    {
+      "id": "live-fdee08eb07",
+      "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 1]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-627718_lhd.flv?txSecret=84c79f98638286337d68e97cc5749c50&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:42.465Z"
+    },
+    {
+      "id": "live-7ecae59375",
+      "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 2 - NGƯỜI CÁ]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-9912143_lhd.flv?auth_key=1796764359-0-0-a2dd8ac2f792a7ef4db0a3732572ab1b",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:42.667Z"
+    },
+    {
+      "id": "live-efb6966266",
+      "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 3 - BLV LUCAS]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-304148_lhd.flv?auth_key=1796764359-0-0-4213d603ca44c7ba5ba4a62146eb7129",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:42.856Z"
+    },
+    {
+      "id": "live-a8128d050f",
+      "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 4 - XUÂN SON]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-501412_lhd.flv?auth_key=1796764359-0-0-3d392576ca311558a60662ab91c4e1a2",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:43.063Z"
+    },
+    {
+      "id": "live-066744d77a",
+      "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 5 - LOKA]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-9912133_lhd.flv?auth_key=1796764359-0-0-79190c50f01ab51f48c8714e36aeff8b",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:43.281Z"
+    },
+    {
+      "id": "live-adab7e6cf5",
+      "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 6 - KINH VÂN]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-623743_lhd.flv?auth_key=1796764359-0-0-ee0eba7e8896aefafc8e7b84abc3b1e9",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:43.466Z"
+    },
+    {
+      "id": "live-d9dbc4428e",
+      "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 7 - TRÀ ĐÁ]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-603914_lhd.flv?auth_key=1796764359-0-0-c1f8950fc8ed458085cb04e3c2f19310",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:43.714Z"
+    },
+    {
+      "id": "live-19322235ce",
+      "title": "BARCELONA VS MAN CITY [SERVER 1]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-620504_lhd.flv?auth_key=1796764359-0-0-fecbfe0f4136dea1a1c6bff8d3b1a3ba",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:43.896Z"
+    },
+    {
+      "id": "live-01fd63aaf5",
+      "title": "BARCELONA VS MAN CITY [SERVER 2 - SAO LA]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-9912140_lhd.flv?txSecret=2dcbf930e4ba5357709083ebc5eb5bcc&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:44.922Z"
+    },
+    {
+      "id": "live-fd82a87fd0",
+      "title": "BARCELONA VS MAN CITY [SERVER 3 - BLV MESSI]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-9912141_lhd.flv?txSecret=187948060b778b79a690a95535660993&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:46.082Z"
+    },
+    {
+      "id": "live-c8e96a1f4d",
+      "title": "BARCELONA VS MAN CITY [SERVER 4 - RICKHANTER]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-9912122_lhd.flv?txSecret=b09b3117ca9c34974b12beccddc193f3&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:47.177Z"
+    },
+    {
+      "id": "live-6edcbd46bb",
+      "title": "BARCELONA VS MAN CITY [SERVER 5 - BLV COCA]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-327159_lhd.flv?txSecret=368bc91b283235e82301e00e548a7d94&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:48.113Z"
+    },
+    {
+      "id": "live-1771126cc4",
+      "title": "BARCELONA VS MAN CITY [SERVER 6 - TẠ BIÊN GIỚI]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-9912144_lhd.flv?txSecret=421e79ac7ee25676da0555c5b3261d05&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:48.634Z"
+    },
+    {
+      "id": "live-3b368469a0",
+      "title": "BARCELONA VS MAN CITY [SERVER 7 - A MÂN]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-627718_lhd.flv?txSecret=84c79f98638286337d68e97cc5749c50&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:49.281Z"
+    },
+    {
+      "id": "live-9be68bbfb3",
+      "title": "BAYERN MUNICH VS SLAVIA PRAHA [SERVER 1]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-9912146_lhd.flv?txSecret=78df7d2815c8933a44f1069dd1cfdc20&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:50.503Z"
+    },
+    {
+      "id": "live-a826d82fd3",
+      "title": "BAYERN MUNICH VS SLAVIA PRAHA [SERVER 2 - ĐỖ TÚ TÀI]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-607552_lhd.flv?auth_key=1796764359-0-0-d4b49d6576e1882e18369db306f53d7a",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:50.695Z"
+    },
+    {
+      "id": "live-29718f1747",
+      "title": "BAYERN MUNICH VS SLAVIA PRAHA [SERVER 3 - BLV LONG]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-9912136_lhd.flv?auth_key=1796764359-0-0-8f779707ed12d984381335bf800d1d36",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:50.891Z"
+    },
+    {
+      "id": "live-b21b12126e",
+      "title": "BAYERN MUNICH VS SLAVIA PRAHA [SERVER 4 - BLV A TÚ]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-9912130_lhd.flv?auth_key=1796764359-0-0-02dd51d69d93905455789e4c1d856ffb",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:51.100Z"
+    },
+    {
+      "id": "live-5cbf890acd",
+      "title": "BAYERN MUNICH VS SLAVIA PRAHA [SERVER 5 - BLV A WIN]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-536185_lhd.flv?auth_key=1796764359-0-0-8cf51913190d356ebe581924feee4e84",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:51.299Z"
+    },
+    {
+      "id": "live-096d31fca4",
+      "title": "BAYERN MUNICH VS SLAVIA PRAHA [SERVER 6 - BLV VOI]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-9912114_lhd.flv?auth_key=1796764359-0-0-bee97191358b357cc5f695fc4a6063b9",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:51.492Z"
+    },
+    {
+      "id": "live-e22777ad2f",
+      "title": "BAYERN MUNICH VS SLAVIA PRAHA [SERVER 7 - 5 LỬA]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-991140_lhd.flv?auth_key=1796764359-0-0-f25012b1026a3b1dc6bbcdb6513dcec7",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:51.713Z"
+    },
+    {
+      "id": "live-54bb9ebaa6",
+      "title": "MAN UTD VS RB LEIPZIG [SERVER 1]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-627718_lhd.flv?txSecret=84c79f98638286337d68e97cc5749c50&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:52.112Z"
+    },
+    {
+      "id": "live-6167013b17",
+      "title": "MAN UTD VS RB LEIPZIG [SERVER 2 - BLV HEHE]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-622241_lhd.flv?txSecret=d3f5db94043c4dba9df840cba34873f1&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:52.329Z"
+    },
+    {
+      "id": "live-bd68c89264",
+      "title": "MAN UTD VS RB LEIPZIG [SERVER 3 - LÃO LÂM]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-527384_lhd.flv?txSecret=e2b4c1f6bf5f5299a3185d74615bdd39&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:52.528Z"
+    },
+    {
+      "id": "live-cad4f6e524",
+      "title": "MAN UTD VS RB LEIPZIG [SERVER 4 - CURRY]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-622240_lhd.flv?txSecret=31e8dd59bc06e76c02e36b6b6ce3120b&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:52.791Z"
+    },
+    {
+      "id": "live-86de0b20ae",
+      "title": "MAN UTD VS RB LEIPZIG [SERVER 5 - CR BƯỞI]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-387694_lhd.flv?txSecret=687d1c9c0869261dbdb9e9a0cab9375a&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:53.009Z"
+    },
+    {
+      "id": "live-9b48b7d10b",
+      "title": "MAN UTD VS RB LEIPZIG [SERVER 6 - BLV CUỘI]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-9912146_lhd.flv?txSecret=78df7d2815c8933a44f1069dd1cfdc20&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:53.331Z"
+    },
+    {
+      "id": "live-c05f1e6959",
+      "title": "MAN UTD VS RB LEIPZIG [SERVER 7 - A BỆU]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-9912142_lhd.flv?auth_key=1796764359-0-0-d4616f847f7a46f3173210b9b5a4b55a",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:53.524Z"
+    },
+    {
+      "id": "live-a8063dfe67",
+      "title": "NAPOLI VS CLUB BRUGGE [SERVER 1]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-617313_lhd.flv?auth_key=1796764359-0-0-46e16acb425c87370205163da055b835",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:53.719Z"
+    },
+    {
+      "id": "live-b08cf06be0",
+      "title": "NAPOLI VS CLUB BRUGGE [SERVER 2 - SẾU ĐẦU ĐỎ]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-627318_lhd.flv?auth_key=1796764359-0-0-9eb365f22a475c66d873e7e795df3fcd",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:53.909Z"
+    },
+    {
+      "id": "live-7641bb3eba",
+      "title": "NAPOLI VS CLUB BRUGGE [SERVER 3 - VINFAST]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-617313_lhd.flv?auth_key=1796764359-0-0-46e16acb425c87370205163da055b835",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:54.211Z"
+    },
+    {
+      "id": "live-48bf6eff4d",
+      "title": "NAPOLI VS CLUB BRUGGE [SERVER 4 - BLV RYO]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-602019_lhd.flv?auth_key=1796764359-0-0-3f4a867e8bd54de4351127ae08ee9aef",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:54.414Z"
+    },
+    {
+      "id": "live-34d23a364c",
+      "title": "NAPOLI VS CLUB BRUGGE [SERVER 5 - NHỊ CA]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-633416_lhd.flv?auth_key=1796764359-0-0-108b3477baae30627c581655ecd2ff62",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:54.620Z"
+    },
+    {
+      "id": "live-b3159fb96f",
+      "title": "AEK ATHENS VS GALATASARAY [SERVER 1]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-620504_lhd.flv?auth_key=1796764359-0-0-fecbfe0f4136dea1a1c6bff8d3b1a3ba",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:54.826Z"
+    },
+    {
+      "id": "live-df73f9184a",
+      "title": "AEK ATHENS VS GALATASARAY [SERVER 2 - BLV ANH TÀI]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-406865_lhd.flv?txSecret=21f7fa237a0902d5d53e9a13310efd84&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:55.404Z"
+    },
+    {
+      "id": "live-b8caefc931",
+      "title": "AEK ATHENS VS GALATASARAY [SERVER 3 - BOSS]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-620504_lhd.flv?auth_key=1796764359-0-0-fecbfe0f4136dea1a1c6bff8d3b1a3ba",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:55.597Z"
+    },
+    {
+      "id": "live-3fe531676d",
+      "title": "AL AHLI VS SHABAB AL AHLI [SERVER 1]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-9912140_lhd.flv?txSecret=2dcbf930e4ba5357709083ebc5eb5bcc&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:55.903Z"
+    },
+    {
+      "id": "live-6c9b5e782d",
+      "title": "AL AHLI VS SHABAB AL AHLI [SERVER 2 - QUỐC KHÁNH]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-511367_lhd.flv?txSecret=2042980646e4f58f670aa97e38860306&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:57.114Z"
+    },
+    {
+      "id": "live-8a6c6502f7",
+      "title": "AL AHLI VS SHABAB AL AHLI [SERVER 3 - BLV GIÓ]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-511367_lhd.flv?txSecret=2042980646e4f58f670aa97e38860306&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:57.993Z"
+    },
+    {
+      "id": "live-7758f5fcb8",
+      "title": "REAL CARTAGENA VS ENVIGADO [SERVER 1]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-9912143_lhd.flv?auth_key=1796764359-0-0-a2dd8ac2f792a7ef4db0a3732572ab1b",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:58.276Z"
+    },
+    {
+      "id": "live-e12c9ba690",
+      "title": "REAL CARTAGENA VS ENVIGADO [SERVER 2 - KENCHU]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-621843_lhd.flv?auth_key=1796764359-0-0-7d2206e2319474d626571c832e87ac72",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:58.484Z"
+    },
+    {
+      "id": "live-e7ab93d1f1",
+      "title": "REAL CARTAGENA VS ENVIGADO [SERVER 3 - BLV CÁO]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-527384_lhd.flv?txSecret=e2b4c1f6bf5f5299a3185d74615bdd39&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:59.328Z"
+    },
+    {
+      "id": "live-7df03aabe6",
+      "title": "REAL CARTAGENA VS ENVIGADO [SERVER 4 - KINH VÂN]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-623743_lhd.flv?auth_key=1796764359-0-0-ee0eba7e8896aefafc8e7b84abc3b1e9",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:59.514Z"
+    },
+    {
+      "id": "live-2b062e06e1",
+      "title": "UNIVERSITARIO DE DEPORTES VS ALIANZA LIMA [SERVER 1]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-622240_lhd.flv?txSecret=31e8dd59bc06e76c02e36b6b6ce3120b&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:12:59.885Z"
+    },
+    {
+      "id": "live-68859f9c8c",
+      "title": "UNIVERSITARIO DE DEPORTES VS ALIANZA LIMA [SERVER 2 - ASHAHI]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-406865_lhd.flv?txSecret=21f7fa237a0902d5d53e9a13310efd84&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:00.264Z"
+    },
+    {
+      "id": "live-1ae29b9bdf",
+      "title": "UNIVERSITARIO DE DEPORTES VS ALIANZA LIMA [SERVER 3 - CHAN ĐÊ]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-501412_lhd.flv?auth_key=1796764359-0-0-3d392576ca311558a60662ab91c4e1a2",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:00.459Z"
+    },
+    {
+      "id": "live-d142ab0c47",
+      "title": "UNIVERSITARIO DE DEPORTES VS ALIANZA LIMA [SERVER 4 - BLV YONE]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-9912132_lhd.flv?txSecret=26b4ce1e90565d3421a8d33b52f44c72&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:00.663Z"
+    },
+    {
+      "id": "live-23357082ea",
+      "title": "MILLONARIOS VS DEPORTIVO CALI [SERVER 1]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-623743_lhd.flv?auth_key=1796764359-0-0-ee0eba7e8896aefafc8e7b84abc3b1e9",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:00.852Z"
+    },
+    {
+      "id": "live-ca28a25f95",
+      "title": "MILLONARIOS VS DEPORTIVO CALI [SERVER 2 - ASHAHI]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-9912132_lhd.flv?txSecret=26b4ce1e90565d3421a8d33b52f44c72&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:01.212Z"
+    },
+    {
+      "id": "live-f9c8457f45",
+      "title": "MILLONARIOS VS DEPORTIVO CALI [SERVER 3 - BLV CÁO]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-617313_lhd.flv?auth_key=1796764359-0-0-46e16acb425c87370205163da055b835",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:01.410Z"
+    },
+    {
+      "id": "live-39be2e82d5",
+      "title": "MILLONARIOS VS DEPORTIVO CALI [SERVER 4 - BÚN ĐẬU]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-9912142_lhd.flv?auth_key=1796764359-0-0-d4616f847f7a46f3173210b9b5a4b55a",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:01.615Z"
+    },
+    {
+      "id": "live-393b36fa8d",
+      "title": "MILLONARIOS VS DEPORTIVO CALI [SERVER 5 - KENCHU]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-9912122_lhd.flv?txSecret=b09b3117ca9c34974b12beccddc193f3&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:02.165Z"
+    },
+    {
+      "id": "live-ab9aacebfc",
+      "title": "MILLONARIOS VS DEPORTIVO CALI [SERVER 6 - BLV HUCK]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-406865_lhd.flv?txSecret=21f7fa237a0902d5d53e9a13310efd84&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:02.291Z"
+    },
+    {
+      "id": "live-8657526528",
+      "title": "MILLONARIOS VS DEPORTIVO CALI [SERVER 7 - ĐAN HÓI]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-9912140_lhd.flv?txSecret=2dcbf930e4ba5357709083ebc5eb5bcc&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:02.653Z"
+    },
+    {
+      "id": "live-d4dfe2fe2e",
+      "title": "AMERICA DE CALI VS ATLETICO BUCARAMANGA [SERVER 1]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-9912136_lhd.flv?auth_key=1796764359-0-0-8f779707ed12d984381335bf800d1d36",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:02.852Z"
+    },
+    {
+      "id": "live-951ea52467",
+      "title": "AMERICA DE CALI VS ATLETICO BUCARAMANGA [SERVER 2 - BLV GIÓ]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-387694_lhd.flv?txSecret=687d1c9c0869261dbdb9e9a0cab9375a&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:03.166Z"
+    },
+    {
+      "id": "live-801f1a1ce5",
+      "title": "AMERICA DE CALI VS ATLETICO BUCARAMANGA [SERVER 3 - CHAN ĐÊ]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-603914_lhd.flv?auth_key=1796764359-0-0-c1f8950fc8ed458085cb04e3c2f19310",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:03.355Z"
+    },
+    {
+      "id": "live-b25c7784dc",
+      "title": "AMERICA DE CALI VS ATLETICO BUCARAMANGA [SERVER 4 - BLV PIRLO]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-387694_lhd.flv?txSecret=687d1c9c0869261dbdb9e9a0cab9375a&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:03.772Z"
+    },
+    {
+      "id": "live-f7e46e8e31",
+      "title": "AMERICA DE CALI VS ATLETICO BUCARAMANGA [SERVER 5 - TYPN]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-304148_lhd.flv?auth_key=1796764359-0-0-4213d603ca44c7ba5ba4a62146eb7129",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:03.982Z"
+    },
+    {
+      "id": "live-b54707a64a",
+      "title": "AMERICA DE CALI VS ATLETICO BUCARAMANGA [SERVER 6 - BLV TAP]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull06.scstream.net/live/stream-9912142_lhd.flv?auth_key=1796764359-0-0-d4616f847f7a46f3173210b9b5a4b55a",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:04.176Z"
+    },
+    {
+      "id": "live-3a90473a65",
+      "title": "AMERICA DE CALI VS ATLETICO BUCARAMANGA [SERVER 7 - BLV TOMIA]",
+      "status": "live",
+      "source": "socolive",
+      "streamUrl": "https://pull.niur.live/live/stream-622240_lhd.flv?txSecret=31e8dd59bc06e76c02e36b6b6ce3120b&txTime=6b18b917",
+      "type": "FLV",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:04.263Z"
+    },
+    {
+      "id": "live-9a7e1163f8",
+      "title": "BARCELONA VS MAN CITY [SERVER 1]",
+      "status": "live",
+      "source": "colatv",
+      "streamUrl": "https://live05.wecile.app/live/02456966.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:16.366Z"
+    },
+    {
+      "id": "live-37f99ca53f",
+      "title": "BARCELONA VS MAN CITY [SERVER 2 - BLV REVIVE]",
+      "status": "live",
+      "source": "colatv",
+      "streamUrl": "https://live05.wecile.app/live/33982309.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:13:28.202Z"
+    },
+    {
+      "id": "live-86842d8cd2",
+      "title": "BAYERN MNCHEN VS SLAVIA PRAGUE [SERVER 2 - BLV 7UP]",
+      "status": "live",
+      "source": "colatv",
+      "streamUrl": "https://live05.wecile.app/live/78905744.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:14:14.358Z"
+    },
+    {
+      "id": "live-446e6271ac",
+      "title": "BARCELONA VS MAN CITY [SERVER 1 - BLV REVIVE]",
+      "status": "live",
+      "source": "xoilac",
+      "streamUrl": "https://live05.yefpwmc.app/live/33982309_tsc.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:14:16.408Z"
+    },
+    {
+      "id": "live-8b6ef99705",
+      "title": "BARCELONA VS MAN CITY [SERVER 2 - BLV SODA]",
+      "status": "live",
+      "source": "xoilac",
+      "streamUrl": "https://live05.yefpwmc.app/live/02456966_tsc.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:14:16.531Z"
+    },
+    {
+      "id": "live-8392fecfe8",
+      "title": "MAN UTD VS RB LEIPZIG [SERVER 1 - BLV C2]",
+      "status": "live",
+      "source": "xoilac",
+      "streamUrl": "https://live05.yefpwmc.app/live/08552895_tsc.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:14:16.644Z"
+    },
+    {
+      "id": "live-c11dfd8339",
+      "title": "MAN UTD VS RB LEIPZIG [SERVER 2 - BLV HỔ VẰN]",
+      "status": "live",
+      "source": "xoilac",
+      "streamUrl": "https://live05.yefpwmc.app/live/07428422_tsc.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:14:16.755Z"
+    },
+    {
+      "id": "live-f6f70d3e83",
+      "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 1 - BLV GIÀ LÀNG]",
+      "status": "live",
+      "source": "xoilac",
+      "streamUrl": "https://live05.yefpwmc.app/live/14830711_tsc.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:14:16.873Z"
+    },
+    {
+      "id": "live-351bddc5b2",
+      "title": "BAYERN MÜNCHEN VS SLAVIA PRAGUE [SERVER 1 - BLV 7UP]",
+      "status": "live",
+      "source": "xoilac",
+      "streamUrl": "https://live05.yefpwmc.app/live/78905744_tsc.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:14:17.039Z"
+    },
+    {
+      "id": "live-656cdb57bb",
+      "title": "A.S. ROMA VS SPORTING [SERVER 1 - BLV FANTA]",
+      "status": "live",
+      "source": "xoilac",
+      "streamUrl": "https://live05.yefpwmc.app/live/16226575_tsc.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:14:17.201Z"
+    },
+    {
+      "id": "live-1ae1724e72",
+      "title": "S.S.C. NAPOLI VS CLUB BRUGGE [SERVER 1 - BLV WARRIOR]",
+      "status": "live",
+      "source": "xoilac",
+      "streamUrl": "https://live05.yefpwmc.app/live/97885009_tsc.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:14:17.311Z"
+    },
+    {
+      "id": "live-72e21f3e71",
+      "title": "AEK ATHENS VS GALATASARAY [SERVER 1 - BLV STING]",
+      "status": "live",
+      "source": "xoilac",
+      "streamUrl": "https://live05.yefpwmc.app/live/14707124_tsc.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:14:17.471Z"
+    },
+    {
+      "id": "live-2380dd52bf",
+      "title": "WEST HAM UNITED VS MIDDLESBROUGH [SERVER 1 - BLV POCARI]",
+      "status": "live",
+      "source": "xoilac",
+      "streamUrl": "https://live05.yefpwmc.app/live/19919577_tsc.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-08T20:14:24.467Z"
     },
     {
       "id": "live-ac1ebb6bb4",
@@ -50,66 +2030,6 @@
       "type": "IFRAME",
       "category": "Sports",
       "crawledAt": "2026-12-08T20:00:28.180Z"
-    },
-    {
-      "id": "live-6a042e7022",
-      "title": "VILLARREAL VS SABAH [SERVER 5 - HQ STREAM 5]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/villarreal-vs-sabah-fk-stream-5",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.180Z"
-    },
-    {
-      "id": "live-8ddeb4c7f7",
-      "title": "VILLARREAL VS SABAH [SERVER 6 - HQ STREAM 6]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/villarreal-vs-sabah-fk-stream-6",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.181Z"
-    },
-    {
-      "id": "live-d487a3284d",
-      "title": "VILLARREAL VS SABAH [SERVER 7 - HQ SPAIN 2]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/villarreal-vs-sabah-fk-stream-7",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.181Z"
-    },
-    {
-      "id": "live-4df5d275d4",
-      "title": "VILLARREAL VS SABAH [SERVER 8 - HQ GERMANY 2]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/villarreal-vs-sabah-fk-stream-8",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.181Z"
-    },
-    {
-      "id": "live-3a0588eae3",
-      "title": "VILLARREAL VS SABAH [SERVER 9 - HQ ITALY]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/villarreal-vs-sabah-fk-stream-9",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.181Z"
-    },
-    {
-      "id": "live-566e0c140a",
-      "title": "VILLARREAL VS SABAH [SERVER 10 - HQ PORTUGAL 2]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/villarreal-vs-sabah-fk-stream-10",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.182Z"
     },
     {
       "id": "live-9066b0d380",
@@ -132,36 +2052,6 @@
       "crawledAt": "2026-12-08T20:00:28.182Z"
     },
     {
-      "id": "live-506f2b4665",
-      "title": "VILLARREAL VS SABAH [SERVER 13 - SPAIN]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/villarreal-vs-sabah-fk-stream-13",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.183Z"
-    },
-    {
-      "id": "live-fc28648cc3",
-      "title": "VILLARREAL VS SABAH [SERVER 14 - GERMANY]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/villarreal-vs-sabah-fk-stream-14",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.183Z"
-    },
-    {
-      "id": "live-03999dc321",
-      "title": "VILLARREAL VS SABAH [SERVER 15 - ITALY]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/villarreal-vs-sabah-fk-stream-15",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.183Z"
-    },
-    {
       "id": "live-86fa55c596",
       "title": "VILLARREAL VS SABAH [SERVER 16 - PORTUGAL]",
       "status": "live",
@@ -170,326 +2060,6 @@
       "type": "IFRAME",
       "category": "Sports",
       "crawledAt": "2026-12-08T20:00:28.184Z"
-    },
-    {
-      "id": "live-44181f28d3",
-      "title": "ROMA VS SPORTING CP [SERVER 1 - STREAM 1]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-1",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.186Z"
-    },
-    {
-      "id": "live-c5e5c67481",
-      "title": "ROMA VS SPORTING CP [SERVER 2 - HQ STREAM 2]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-2",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.186Z"
-    },
-    {
-      "id": "live-fbbe245815",
-      "title": "ROMA VS SPORTING CP [SERVER 3 - HQ STREAM 3]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-3",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.186Z"
-    },
-    {
-      "id": "live-7421d19ea0",
-      "title": "ROMA VS SPORTING CP [SERVER 4 - HQ STREAM 4]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-4",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.187Z"
-    },
-    {
-      "id": "live-484945b9df",
-      "title": "ROMA VS SPORTING CP [SERVER 5 - HQ ITALY]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-5",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.187Z"
-    },
-    {
-      "id": "live-2278de3a65",
-      "title": "ROMA VS SPORTING CP [SERVER 6 - HQ PORTUGAL]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-6",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.188Z"
-    },
-    {
-      "id": "live-7c87b13fab",
-      "title": "ROMA VS SPORTING CP [SERVER 7 - STREAM 7]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-7",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.188Z"
-    },
-    {
-      "id": "live-e7a1b0421a",
-      "title": "ROMA VS SPORTING CP [SERVER 8 - STREAM 8]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-8",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.188Z"
-    },
-    {
-      "id": "live-d82ce2fa26",
-      "title": "ROMA VS SPORTING CP [SERVER 9 - ITALY]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-9",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.189Z"
-    },
-    {
-      "id": "live-b161545a3f",
-      "title": "ROMA VS SPORTING CP [SERVER 10 - PORTUGAL]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/as-roma-vs-sporting-cp-stream-10",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.189Z"
-    },
-    {
-      "id": "live-1c7a079933",
-      "title": "SERBIA W VS SWEDEN W [SERVER 1 - STREAM 1]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/serbia-w-vs-sweden-w-stream-1",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.191Z"
-    },
-    {
-      "id": "live-cf0ca3649b",
-      "title": "SERBIA W VS SWEDEN W [SERVER 2 - STREAM 2]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/serbia-w-vs-sweden-w-stream-2",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.192Z"
-    },
-    {
-      "id": "live-61d3ca2fa2",
-      "title": "SERBIA W VS SWEDEN W [SERVER 3 - STREAM 3]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/serbia-w-vs-sweden-w-stream-3",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.192Z"
-    },
-    {
-      "id": "live-6075d5d481",
-      "title": "ALDERSHOT TOWN VS ALTRINCHAM [SERVER 1 - STREAM 1]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/aldershot-town-vs-altrincham-stream-1",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.193Z"
-    },
-    {
-      "id": "live-bd01faca1f",
-      "title": "ALDERSHOT TOWN VS ALTRINCHAM [SERVER 2 - HQ STREAM 2]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/aldershot-town-vs-altrincham-stream-2",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.193Z"
-    },
-    {
-      "id": "live-3463852d98",
-      "title": "ALDERSHOT TOWN VS ALTRINCHAM [SERVER 3 - STREAM 3]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/aldershot-town-vs-altrincham-stream-3",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.194Z"
-    },
-    {
-      "id": "live-415f92d34f",
-      "title": "DAGENHAM & REDBRIDGE VS DORKING [SERVER 1 - STREAM 1]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/dagenham-redbridge-vs-dorking-stream-1",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.194Z"
-    },
-    {
-      "id": "live-856d82965b",
-      "title": "DAGENHAM & REDBRIDGE VS DORKING [SERVER 2 - HQ STREAM 2]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/dagenham-redbridge-vs-dorking-stream-2",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.195Z"
-    },
-    {
-      "id": "live-3b178ee03d",
-      "title": "DAGENHAM & REDBRIDGE VS DORKING [SERVER 3 - STREAM 3]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/dagenham-redbridge-vs-dorking-stream-3",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.196Z"
-    },
-    {
-      "id": "live-7779affa5b",
-      "title": "EASTLEIGH VS AFC HORNCHURCH [SERVER 1 - STREAM 1]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/eastleigh-vs-afc-hornchurch-stream-1",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.196Z"
-    },
-    {
-      "id": "live-3543688f64",
-      "title": "EASTLEIGH VS AFC HORNCHURCH [SERVER 2 - HQ STREAM 2]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/eastleigh-vs-afc-hornchurch-stream-2",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.197Z"
-    },
-    {
-      "id": "live-e4a45b8e05",
-      "title": "EASTLEIGH VS AFC HORNCHURCH [SERVER 3 - STREAM 3]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/eastleigh-vs-afc-hornchurch-stream-3",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.203Z"
-    },
-    {
-      "id": "live-d285ac2744",
-      "title": "HARROGATE TOWN VS WOKING [SERVER 1 - STREAM 1]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/harrogate-town-vs-woking-stream-1",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.203Z"
-    },
-    {
-      "id": "live-2ecffe7a67",
-      "title": "HARROGATE TOWN VS WOKING [SERVER 2 - HQ STREAM 2]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/harrogate-town-vs-woking-stream-2",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.205Z"
-    },
-    {
-      "id": "live-d712914cd6",
-      "title": "HARROGATE TOWN VS WOKING [SERVER 3 - STREAM 3]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/harrogate-town-vs-woking-stream-3",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.206Z"
-    },
-    {
-      "id": "live-920c7411f1",
-      "title": "SOUTH SHIELDS VS SCARBOROUGH [SERVER 1 - HQ STREAM 1]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/south-shields-vs-scarborough-stream-1",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.207Z"
-    },
-    {
-      "id": "live-86cb34b734",
-      "title": "SOUTH SHIELDS VS SCARBOROUGH [SERVER 2 - STREAM 2]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/south-shields-vs-scarborough-stream-2",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.207Z"
-    },
-    {
-      "id": "live-3356d614cc",
-      "title": "SWANSEA CITY VS BOLTON WANDERERS [SERVER 1 - STREAM 1]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/swansea-city-vs-bolton-wanderers-stream-1",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.208Z"
-    },
-    {
-      "id": "live-c67941405d",
-      "title": "SWANSEA CITY VS BOLTON WANDERERS [SERVER 2 - STREAM 2]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/swansea-city-vs-bolton-wanderers-stream-2",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.209Z"
-    },
-    {
-      "id": "live-1c66d88b94",
-      "title": "BIRMINGHAM CITY VS WATFORD [SERVER 1 - STREAM 1]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/birmingham-city-vs-watford-stream-1",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.209Z"
-    },
-    {
-      "id": "live-0b61bc3240",
-      "title": "BIRMINGHAM CITY VS WATFORD [SERVER 2 - STREAM 2]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/birmingham-city-vs-watford-stream-2",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.210Z"
-    },
-    {
-      "id": "live-caceb859a6",
-      "title": "BIRMINGHAM CITY VS WATFORD [SERVER 3 - STREAM 3]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/birmingham-city-vs-watford-stream-3",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.211Z"
     },
     {
       "id": "live-0d774cce26",
@@ -512,686 +2082,6 @@
       "crawledAt": "2026-12-08T20:00:28.213Z"
     },
     {
-      "id": "live-4284c77a42",
-      "title": "VECHTA VS CHOLET [SERVER 1 - STREAM 1]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/vechta-vs-cholet-stream-1",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.213Z"
-    },
-    {
-      "id": "live-6d3eed17c6",
-      "title": "VECHTA VS CHOLET [SERVER 2 - HQ STREAM 2]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/vechta-vs-cholet-stream-2",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.214Z"
-    },
-    {
-      "id": "live-826ce1e326",
-      "title": "VECHTA VS CHOLET [SERVER 3 - STREAM 3]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/vechta-vs-cholet-stream-3",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.215Z"
-    },
-    {
-      "id": "live-4f2c3ceb43",
-      "title": "PAOK VS KK BOSNA [SERVER 1 - HQ GREECE]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/paok-vs-kk-bosna-stream-1",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.215Z"
-    },
-    {
-      "id": "live-b321a9e52d",
-      "title": "PAOK VS KK BOSNA [SERVER 2 - GREECE]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/paok-vs-kk-bosna-stream-2",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.216Z"
-    },
-    {
-      "id": "live-a659122e0a",
-      "title": "VIKING VS. FEYENOORD ROTTERDAM SERVER 1 [HD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/vfk-fey",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.216Z"
-    },
-    {
-      "id": "live-5da3e744a4",
-      "title": "VIKING VS. FEYENOORD ROTTERDAM SERVER 2 [SD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/vfk-fey_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.217Z"
-    },
-    {
-      "id": "live-c02fd52b08",
-      "title": "VILLARREAL VS. SABAH SERVER 1 [HD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/vil-sab",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.217Z"
-    },
-    {
-      "id": "live-5ef8634302",
-      "title": "VILLARREAL VS. SABAH SERVER 2 [SD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/vil-sab_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.218Z"
-    },
-    {
-      "id": "live-ee3b953208",
-      "title": "THE GOLAZO SHOW SERVER 1 [HD | PARAMOUNT+]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/the-golazo-show-33589",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.218Z"
-    },
-    {
-      "id": "live-cd152564bd",
-      "title": "THE GOLAZO SHOW SERVER 2 [SD | PARAMOUNT+]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/the-golazo-show-33589_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.219Z"
-    },
-    {
-      "id": "live-7101fe8bf0",
-      "title": "AEK ATHENS VS. GALATASARAY SERVER 1 [HD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/aek-gal",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.219Z"
-    },
-    {
-      "id": "live-5001327525",
-      "title": "AEK ATHENS VS. GALATASARAY SERVER 2 [SD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/aek-gal_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.220Z"
-    },
-    {
-      "id": "live-6cd3cecb82",
-      "title": "ROMA VS. SPORTING CP SERVER 1 [HD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/roma-scp",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.220Z"
-    },
-    {
-      "id": "live-0b336c7098",
-      "title": "ROMA VS. SPORTING CP SERVER 2 [SD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/roma-scp_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.221Z"
-    },
-    {
-      "id": "live-ba417e77c0",
-      "title": "ASTON VILLA VS. PARIS SAINT GERMAIN SERVER 1 [HD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/avl-psg",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.221Z"
-    },
-    {
-      "id": "live-ae045e15ad",
-      "title": "ASTON VILLA VS. PARIS SAINT GERMAIN SERVER 2 [SD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/avl-psg_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.221Z"
-    },
-    {
-      "id": "live-1cab8ac4a6",
-      "title": "BARCELONA VS. MAN CITY SERVER 1 [HD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/bar-mci",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.222Z"
-    },
-    {
-      "id": "live-89f7a30c8c",
-      "title": "BARCELONA VS. MAN CITY SERVER 2 [SD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/bar-mci_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.222Z"
-    },
-    {
-      "id": "live-7e91170e8b",
-      "title": "BAYERN MUNICH VS. SLAVIA PRAGUE SERVER 1 [HD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/bay-slp",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.223Z"
-    },
-    {
-      "id": "live-4355e01ba5",
-      "title": "BAYERN MUNICH VS. SLAVIA PRAGUE SERVER 2 [SD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/bay-slp_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.223Z"
-    },
-    {
-      "id": "live-a20e65e0f3",
-      "title": "MAN UTD VS. RB LEIPZIG SERVER 1 [HD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/mun-rbl",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.224Z"
-    },
-    {
-      "id": "live-187a25007b",
-      "title": "MAN UTD VS. RB LEIPZIG SERVER 2 [SD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/mun-rbl_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.224Z"
-    },
-    {
-      "id": "live-471a5139c3",
-      "title": "NAPOLI VS. CLUB BRUGGE SERVER 1 [HD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/nap-bru",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.224Z"
-    },
-    {
-      "id": "live-79d6e2bea9",
-      "title": "NAPOLI VS. CLUB BRUGGE SERVER 2 [SD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-08/nap-bru_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.225Z"
-    },
-    {
-      "id": "live-6cb24bf93b",
-      "title": "NFL NETWORK SERVER 1 [HD | NFL NETWORK (ESPN)]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/nfl-network",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.225Z"
-    },
-    {
-      "id": "live-6dd623b681",
-      "title": "NFL NETWORK SERVER 2 [SD | NFL NETWORK (ESPN)]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/nfl-network_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.226Z"
-    },
-    {
-      "id": "live-248365fba2",
-      "title": "FOX FOOTY SERVER 1 [HD | KAYO]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-fox-footy",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.226Z"
-    },
-    {
-      "id": "live-ad0364ca32",
-      "title": "FOX FOOTY SERVER 2 [SD | KAYO]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-fox-footy_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.227Z"
-    },
-    {
-      "id": "live-45fdb764eb",
-      "title": "WILLOW SERVER 1 [HD | WILLOW]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-willow",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.228Z"
-    },
-    {
-      "id": "live-ad1063b18c",
-      "title": "WILLOW SERVER 2 [SD | WILLOW]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-willow_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.228Z"
-    },
-    {
-      "id": "live-0d08d7584e",
-      "title": "WILLOW SERVER 3 [HD | WILLOW 2]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-willow-2",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.229Z"
-    },
-    {
-      "id": "live-e751b147cf",
-      "title": "WILLOW SERVER 4 [SD | WILLOW 2]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-willow-2_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.229Z"
-    },
-    {
-      "id": "live-ff5cc2c800",
-      "title": "WILLOW SERVER 5 [HD | WILLOW SPORTS]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-willow-sports",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.230Z"
-    },
-    {
-      "id": "live-55780e7935",
-      "title": "WILLOW SERVER 6 [SD | WILLOW SPORTS]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-willow-sports_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.230Z"
-    },
-    {
-      "id": "live-3871cfc2a1",
-      "title": "FOX CRICKET SERVER 1 [HD | KAYO]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-fox-cricket",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.231Z"
-    },
-    {
-      "id": "live-ada3944b79",
-      "title": "FOX CRICKET SERVER 2 [SD | KAYO]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-fox-cricket_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.231Z"
-    },
-    {
-      "id": "live-74ff7a0d5c",
-      "title": "NHL NETWORK SERVER 1 [HD | NHL NETWORK]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/nhl-network-29780",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.231Z"
-    },
-    {
-      "id": "live-a197d1f683",
-      "title": "NHL NETWORK SERVER 2 [SD | NHL NETWORK]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/nhl-network-29780_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.232Z"
-    },
-    {
-      "id": "live-351f0f8316",
-      "title": "FOX LEAGUE SERVER 1 [HD | KAYO]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-fox-league",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.232Z"
-    },
-    {
-      "id": "live-26de88c6b5",
-      "title": "FOX LEAGUE SERVER 2 [SD | KAYO]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-fox-league_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.233Z"
-    },
-    {
-      "id": "live-f84821fbaf",
-      "title": "TENNIS CHANNEL SERVER 1 [HD | TENNIS CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/tennis-channel",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.233Z"
-    },
-    {
-      "id": "live-5213fca0dd",
-      "title": "TENNIS CHANNEL SERVER 2 [SD | TENNIS CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/tennis-channel_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.234Z"
-    },
-    {
-      "id": "live-6b7fad9faf",
-      "title": "24/7 SOUTH PARK SERVER 1 [HD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-south-park",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.234Z"
-    },
-    {
-      "id": "live-88394c1720",
-      "title": "24/7 SOUTH PARK SERVER 2 [SD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-south-park_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.234Z"
-    },
-    {
-      "id": "live-575b4e0e31",
-      "title": "24/7 COWS SERVER 1 [HD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-cows",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.236Z"
-    },
-    {
-      "id": "live-992b3b0b63",
-      "title": "24/7 COWS SERVER 2 [SD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-cows_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.236Z"
-    },
-    {
-      "id": "live-b67896d88e",
-      "title": "24/7 FAMILY GUY SERVER 1 [HD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-family-guy",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.237Z"
-    },
-    {
-      "id": "live-e6bd0565a6",
-      "title": "24/7 FAMILY GUY SERVER 2 [SD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-family-guy_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.237Z"
-    },
-    {
-      "id": "live-768f00de64",
-      "title": "24/7 THE SIMPSONS SERVER 1 [HD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-the-simpsons",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.238Z"
-    },
-    {
-      "id": "live-019232c3b9",
-      "title": "24/7 THE SIMPSONS SERVER 2 [SD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-the-simpsons_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.238Z"
-    },
-    {
-      "id": "live-aeabec081d",
-      "title": "24/7 SPONGEBOB SQUAREPANTS SERVER 1 [HD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-spongebob-squarepants",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.239Z"
-    },
-    {
-      "id": "live-8b59a67207",
-      "title": "24/7 SPONGEBOB SQUAREPANTS SERVER 2 [SD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-spongebob-squarepants_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.239Z"
-    },
-    {
-      "id": "live-b5c26b2629",
-      "title": "RALLY TV SERVER 1 [24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/rally-tv",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.240Z"
-    },
-    {
-      "id": "live-0ae80d18b3",
-      "title": "CNN SERVER 1 [HD | CNN]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/cnn-31729",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.240Z"
-    },
-    {
-      "id": "live-c37b0c440e",
-      "title": "CNN SERVER 2 [SD | CNN]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/cnn-31729_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.241Z"
-    },
-    {
-      "id": "live-ac2ad0e8f9",
-      "title": "FOX NEWS SERVER 1 [HD | FOX NEWS]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/fox-news-31730",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.241Z"
-    },
-    {
-      "id": "live-1b2e7f5626",
-      "title": "FOX NEWS SERVER 2 [SD | FOX NEWS]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/fox-news-31730_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:28.242Z"
-    },
-    {
-      "id": "live-7a73076790",
-      "title": "VIKING VS FEYENOORD ROTTERDAM [SERVER 1 - HD]",
-      "status": "live",
-      "source": "90minutes",
-      "streamUrl": "https://messi.damitv.st/live-hls/channel/ucl/2026-12-08/vfk-fey/playlist.m3u8?tk=StJNPC8FxPltX8y0mchusw&e=1796803166",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:31.147Z"
-    },
-    {
-      "id": "live-994ca3b72c",
-      "title": "VILLARREAL VS SABAH [SERVER 1 - HD]",
-      "status": "live",
-      "source": "90minutes",
-      "streamUrl": "https://messi.damitv.st/live-hls/channel/ucl/2026-12-08/vil-sab/playlist.m3u8?tk=StJNPC8FxPltX8y0mchusw&e=1796803166",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:00:32.124Z"
-    },
-    {
-      "id": "live-8d3f6576c2",
-      "title": "QUEENS PARK RANGERS VS WOLVERHAMPTON WANDERERS",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6MweZwSjBeuUVQiuDZ.m3u8?txSecret=18469f5f16daff55fa738d1112c1d556&txTime=6B186367&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:04.957Z"
-    },
-    {
-      "id": "live-fb38b35bb4",
-      "title": "WREXHAM VS CHARLTON ATHLETIC",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6MweZwSjBCXi3eouNo.m3u8?txSecret=b3f83f987b8dbc8e3e797d71a61fdb73&txTime=6B186369&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:05.823Z"
-    },
-    {
-      "id": "live-a534f3d7d2",
-      "title": "MILLWALL VS SHEFFIELD UNITED",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6MweZwSjBh6xMtYpNT.m3u8?txSecret=d5ba1072b697afbf321c74808de673ea&txTime=6B18636A&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:06.657Z"
-    },
-    {
-      "id": "live-db684e6f12",
-      "title": "WEST BROMWICH ALBION VS CARDIFF CITY",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6MweZwSjBEjBv8dpXh.m3u8?txSecret=46a60275c5dc864c65a7d65086e8f5bd&txTime=6B18636B&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:07.286Z"
-    },
-    {
-      "id": "live-7cfd38e20d",
-      "title": "BLACKBURN ROVERS VS NORWICH CITY",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6MweZwSjBaWWkT54um.m3u8?txSecret=d46042b80eb95e2859cd033e09c9f999&txTime=6B18636B&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:07.625Z"
-    },
-    {
-      "id": "live-1d97ea2941",
-      "title": "SWANSEA CITY VS BOLTON WANDERERS",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6MweZwSjBjJSENNjXM.m3u8?txSecret=704340b3a862e2235a46bacf891dc32c&txTime=6B18636C&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:07.964Z"
-    },
-    {
-      "id": "live-b345d63ea9",
-      "title": "SAMPDORIA VS MODENA",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/sd-6MwarbSU4UBmqe6qe7.m3u8?txSecret=4a32ecf5c7142e612809aa35d539f307&txTime=6B18636C&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:08.290Z"
-    },
-    {
-      "id": "live-c2c186cea5",
-      "title": "AL AHLI VS SHABAB AL AHLI",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4TCU7ms5a8naoR.m3u8?txSecret=28df929eb6df89a3dfa39b2034ab118e&txTime=6B18636C&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:08.653Z"
-    },
-    {
       "id": "live-6030caa5a9",
       "title": "ITTIHAD ALEXANDRIA VS ENPPI",
       "status": "live",
@@ -1210,116 +2100,6 @@
       "type": "HLS",
       "category": "Sports",
       "crawledAt": "2026-12-08T20:02:09.604Z"
-    },
-    {
-      "id": "live-9e9c8d801a",
-      "title": "AEK ATHENS VS GALATASARAY",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xWggiqKAYiBQj.m3u8?txSecret=296c29f5a1b9017ebf561b6f8e4a426a&txTime=6B18636E&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:09.951Z"
-    },
-    {
-      "id": "live-0a82570b8e",
-      "title": "ASTON VILLA VS PARIS SAINT GERMAIN",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xWgBacnscQSTH.m3u8?txSecret=5fb25f7de60a47e17cfbf390ac76afcb&txTime=6B18636E&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:10.325Z"
-    },
-    {
-      "id": "live-5108b08ee1",
-      "title": "NAPOLI VS CLUB BRUGGE",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xXS1GexVfoqPu.m3u8?txSecret=2d1c50d8ab566548aeb6e3932073cdc5&txTime=6B18636E&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:10.965Z"
-    },
-    {
-      "id": "live-38f8683adb",
-      "title": "BARCELONA VS MAN CITY",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xWg1oYpKqFzsy_md.m3u8?txSecret=b1af920672510b201e3b8a090ec7645b&txTime=6B18636F&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:11.570Z"
-    },
-    {
-      "id": "live-38b2455d7a",
-      "title": "BAYERN MUNICH VS SLAVIA PRAHA",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xWg1PNXkZAvC7.m3u8?txSecret=a76be6b0be71307a4a2f67e7226315d1&txTime=6B186370&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:12.409Z"
-    },
-    {
-      "id": "live-8786dfd0c6",
-      "title": "WEST HAM UNITED VS MIDDLESBROUGH",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/sd-6MweZwSjBmVv6rCegF.m3u8?txSecret=2acadcacb80ac90ab9ce1c82a1c6b539&txTime=6B186371&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:12.794Z"
-    },
-    {
-      "id": "live-8f74d236c8",
-      "title": "MAN UTD VS RB LEIPZIG",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xXS1ETUdByvF1_md.m3u8?txSecret=0ef70aad5ca451ada37c49841ea2fca9&txTime=6B186371&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:13.361Z"
-    },
-    {
-      "id": "live-63e7c720e1",
-      "title": "ROMA VS SPORTING CP",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xWgBRpsPh6mqh.m3u8?txSecret=294c355ca29b5e4b8925f659d822e4f4&txTime=6B186371&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:13.726Z"
-    },
-    {
-      "id": "live-9a7e1163f8",
-      "title": "BARCELONA VS MAN CITY [SERVER 1]",
-      "status": "live",
-      "source": "colatv",
-      "streamUrl": "https://live05.wecile.app/live/02456966.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:36.897Z"
-    },
-    {
-      "id": "live-37f99ca53f",
-      "title": "BARCELONA VS MAN CITY [SERVER 2 - BLV REVIVE]",
-      "status": "live",
-      "source": "colatv",
-      "streamUrl": "https://live05.wecile.app/live/33982309.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:02:48.864Z"
-    },
-    {
-      "id": "live-416258efe2",
-      "title": "MAN UTD VS RB LEIPZIG [SERVER 1]",
-      "status": "live",
-      "source": "colatv",
-      "streamUrl": "https://live05.wecile.app/live/08552895.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:03:01.813Z"
     },
     {
       "id": "live-44e716da72",
@@ -1342,146 +2122,6 @@
       "crawledAt": "2026-12-08T20:04:04.227Z"
     },
     {
-      "id": "live-a6db26f024",
-      "title": "AL AHLI VS AL AHLI [SERVER 1]",
-      "status": "live",
-      "source": "colatv",
-      "streamUrl": "https://live05.wecile.app/live/87547578.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:04:16.453Z"
-    },
-    {
-      "id": "live-9940da207d",
-      "title": "AL AHLI VS AL AHLI [SERVER 2 - BLV MOUNTAIN DEW]",
-      "status": "live",
-      "source": "colatv",
-      "streamUrl": "https://live05.wecile.app/live/87547578.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:04:29.934Z"
-    },
-    {
-      "id": "live-446e6271ac",
-      "title": "BARCELONA VS MAN CITY [SERVER 1 - BLV REVIVE]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/33982309_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:04:31.518Z"
-    },
-    {
-      "id": "live-8b6ef99705",
-      "title": "BARCELONA VS MAN CITY [SERVER 2 - BLV SODA]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/02456966_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:04:31.640Z"
-    },
-    {
-      "id": "live-8392fecfe8",
-      "title": "MAN UTD VS RB LEIPZIG [SERVER 1 - BLV C2]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/08552895_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:04:31.758Z"
-    },
-    {
-      "id": "live-c11dfd8339",
-      "title": "MAN UTD VS RB LEIPZIG [SERVER 2 - BLV HỔ VẰN]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/07428422_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:04:31.824Z"
-    },
-    {
-      "id": "live-f6f70d3e83",
-      "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 1 - BLV GIÀ LÀNG]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/14830711_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:04:31.947Z"
-    },
-    {
-      "id": "live-351bddc5b2",
-      "title": "BAYERN MÜNCHEN VS SLAVIA PRAGUE [SERVER 1 - BLV 7UP]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/78905744_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:04:32.023Z"
-    },
-    {
-      "id": "live-1ae1724e72",
-      "title": "S.S.C. NAPOLI VS CLUB BRUGGE [SERVER 1 - BLV WARRIOR]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/97885009_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:04:32.094Z"
-    },
-    {
-      "id": "live-0005e30a01",
-      "title": "AL AHLI VS AL AHLI [SERVER 1 - BLV MOUNTAIN DEW]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/87547578_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:04:32.214Z"
-    },
-    {
-      "id": "live-72e21f3e71",
-      "title": "AEK ATHENS VS GALATASARAY [SERVER 1 - BLV STING]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/14707124_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:04:32.313Z"
-    },
-    {
-      "id": "live-2380dd52bf",
-      "title": "WEST HAM UNITED VS MIDDLESBROUGH [SERVER 1 - BLV POCARI]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/19919577_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:04:32.403Z"
-    },
-    {
-      "id": "live-656cdb57bb",
-      "title": "A.S. ROMA VS SPORTING [SERVER 1 - BLV FANTA]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/16226575_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T20:04:38.318Z"
-    },
-    {
-      "id": "live-e1ed9dc8e8",
-      "title": "VIKING VS FEYENOORD",
-      "status": "live",
-      "source": "hesgoal",
-      "streamUrl": "https://a12.kora-plus.li/live/tnt8.m3u8?token=XbT3RiB0v15fWyI_vTCFLFJtdxA&exp=1796762853",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:47:35.850Z"
-    },
-    {
       "id": "live-15f4f2d0c7",
       "title": "BAYERN MÜNCHEN VS SLAVIA PRAHA",
       "status": "live",
@@ -1490,16 +2130,6 @@
       "type": "HLS",
       "category": "Sports",
       "crawledAt": "2026-12-08T19:48:28.861Z"
-    },
-    {
-      "id": "live-181a426487",
-      "title": "NAPOLI VS CLUB BRUGGE KV",
-      "status": "live",
-      "source": "hesgoal",
-      "streamUrl": "https://a15.kora-plus.li/live/tnt6.m3u8?token=q6p-ezR_brMzvXwYumBQRQdJc7Y&exp=1796762913",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:48:36.397Z"
     },
     {
       "id": "live-817289301b",
@@ -1520,46 +2150,6 @@
       "type": "HLS",
       "category": "Sports",
       "crawledAt": "2026-12-08T19:49:02.265Z"
-    },
-    {
-      "id": "live-3fe531676d",
-      "title": "AL AHLI VS SHABAB AL AHLI [SERVER 1]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull.niur.live/live/stream-9912146_lhd.flv?txSecret=6fd50ae22d87924c4596c2465542c0e6&txTime=6b18b38f",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:04.137Z"
-    },
-    {
-      "id": "live-6c9b5e782d",
-      "title": "AL AHLI VS SHABAB AL AHLI [SERVER 2 - QUỐC KHÁNH]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull06.scstream.net/live/stream-9912129_lhd.flv?auth_key=1796762943-0-0-26402600d24e5058b910c80469188792",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:05.299Z"
-    },
-    {
-      "id": "live-8a6c6502f7",
-      "title": "AL AHLI VS SHABAB AL AHLI [SERVER 3 - BLV GIÓ]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull06.scstream.net/live/stream-321443_lhd.flv?auth_key=1796762943-0-0-bb630b968323f6366759550a8cd392cc",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:05.515Z"
-    },
-    {
-      "id": "live-9be68bbfb3",
-      "title": "BAYERN MUNICH VS SLAVIA PRAHA [SERVER 1]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull.niur.live/live/stream-9912140_lhd.flv?txSecret=2ee90aa2a92398d2c64169a26c10d2a0&txTime=6b18b38f",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:05.780Z"
     },
     {
       "id": "live-4f27099587",
@@ -1602,16 +2192,6 @@
       "crawledAt": "2026-12-08T19:49:06.697Z"
     },
     {
-      "id": "live-096d31fca4",
-      "title": "BAYERN MUNICH VS SLAVIA PRAHA [SERVER 6 - BLV VOI]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull06.scstream.net/live/stream-9912114_lhd.flv?auth_key=1796762943-0-0-cd7f0242af333800f98dfb77d4a8452c",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:06.927Z"
-    },
-    {
       "id": "live-29cd961b92",
       "title": "BAYERN MUNICH VS SLAVIA PRAHA [SERVER 7 - ĐỖ TÚ TÀI]",
       "status": "live",
@@ -1642,16 +2222,6 @@
       "crawledAt": "2026-12-08T19:49:08.000Z"
     },
     {
-      "id": "live-86de0b20ae",
-      "title": "MAN UTD VS RB LEIPZIG [SERVER 5 - CR BƯỞI]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull.niur.live/live/stream-387694_lhd.flv?txSecret=74a882f1928afe862665938cd66415dc&txTime=6b18b38f",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:08.241Z"
-    },
-    {
       "id": "live-ac61bc7d5a",
       "title": "MAN UTD VS RB LEIPZIG [SERVER 6 - LÃO LÂM]",
       "status": "live",
@@ -1670,16 +2240,6 @@
       "type": "FLV",
       "category": "Sports",
       "crawledAt": "2026-12-08T19:49:08.792Z"
-    },
-    {
-      "id": "live-dca3abe48e",
-      "title": "ROMA VS SPORTING CP [SERVER 1]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull.niur.live/live/stream-9912141_lhd.flv?txSecret=504086ef79d86c0ad51d99b2ab985125&txTime=6b18b38f",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:09.026Z"
     },
     {
       "id": "live-7cc76177a4",
@@ -1702,16 +2262,6 @@
       "crawledAt": "2026-12-08T19:49:09.468Z"
     },
     {
-      "id": "live-eb5c5085e0",
-      "title": "ROMA VS SPORTING CP [SERVER 4 - CANDY]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull.niur.live/live/stream-632877_lhd.flv?txSecret=1ea55bcbc25a2c022ccbefa9d5af84a3&txTime=6b18b38f",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:09.771Z"
-    },
-    {
       "id": "live-6fe373fdea",
       "title": "ROMA VS SPORTING CP [SERVER 5 - BLV BẢY]",
       "status": "live",
@@ -1720,16 +2270,6 @@
       "type": "FLV",
       "category": "Sports",
       "crawledAt": "2026-12-08T19:49:09.976Z"
-    },
-    {
-      "id": "live-fdee08eb07",
-      "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 1]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull06.scstream.net/live/stream-991140_lhd.flv?auth_key=1796762943-0-0-c9efe03d839f41615fdc313a3286ecc0",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:10.192Z"
     },
     {
       "id": "live-6e2fef0585",
@@ -1772,26 +2312,6 @@
       "crawledAt": "2026-12-08T19:49:11.240Z"
     },
     {
-      "id": "live-adab7e6cf5",
-      "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 6 - KINH VÂN]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull06.scstream.net/live/stream-623743_lhd.flv?auth_key=1796762943-0-0-990a482f8249b68aee0133de358f0694",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:11.500Z"
-    },
-    {
-      "id": "live-d9dbc4428e",
-      "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 7 - TRÀ ĐÁ]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull06.scstream.net/live/stream-603914_lhd.flv?auth_key=1796762943-0-0-3396ce33b8506a0fd105001f48b974d6",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:11.725Z"
-    },
-    {
       "id": "live-7fad00ec56",
       "title": "BARCELONA VS MAN CITY [SERVER 2 - BLV MESSI]",
       "status": "live",
@@ -1830,26 +2350,6 @@
       "type": "FLV",
       "category": "Sports",
       "crawledAt": "2026-12-08T19:49:12.778Z"
-    },
-    {
-      "id": "live-3b368469a0",
-      "title": "BARCELONA VS MAN CITY [SERVER 7 - A MÂN]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull.niur.live/live/stream-627718_lhd.flv?txSecret=7e0a23473dcc1bbd01b3d0d98af4bc73&txTime=6b18b38f",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:13.245Z"
-    },
-    {
-      "id": "live-a8063dfe67",
-      "title": "NAPOLI VS CLUB BRUGGE [SERVER 1]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull06.scstream.net/live/stream-633416_lhd.flv?auth_key=1796762943-0-0-d6cbeccdfc4b6b872239777698c173b5",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:13.491Z"
     },
     {
       "id": "live-fb7fe14f55",
@@ -1892,16 +2392,6 @@
       "crawledAt": "2026-12-08T19:49:14.428Z"
     },
     {
-      "id": "live-b3159fb96f",
-      "title": "AEK ATHENS VS GALATASARAY [SERVER 1]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull06.scstream.net/live/stream-603914_lhd.flv?auth_key=1796762943-0-0-3396ce33b8506a0fd105001f48b974d6",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:14.658Z"
-    },
-    {
       "id": "live-adef263d6a",
       "title": "AEK ATHENS VS GALATASARAY [SERVER 2 - BOSS]",
       "status": "live",
@@ -1922,16 +2412,6 @@
       "crawledAt": "2026-12-08T19:49:15.213Z"
     },
     {
-      "id": "live-7758f5fcb8",
-      "title": "REAL CARTAGENA VS ENVIGADO [SERVER 1]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull.niur.live/live/stream-387694_lhd.flv?txSecret=74a882f1928afe862665938cd66415dc&txTime=6b18b38f",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:15.321Z"
-    },
-    {
       "id": "live-665f388ca5",
       "title": "REAL CARTAGENA VS ENVIGADO [SERVER 2 - KINH VÂN]",
       "status": "live",
@@ -1942,16 +2422,6 @@
       "crawledAt": "2026-12-08T19:49:15.543Z"
     },
     {
-      "id": "live-e7ab93d1f1",
-      "title": "REAL CARTAGENA VS ENVIGADO [SERVER 3 - BLV CÁO]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull.niur.live/live/stream-511367_lhd.flv?txSecret=d1cdcf31bcf5708a7e31d34d53f2e312&txTime=6b18b38f",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:15.652Z"
-    },
-    {
       "id": "live-8c060d8415",
       "title": "REAL CARTAGENA VS ENVIGADO [SERVER 4 - KENCHU]",
       "status": "live",
@@ -1960,16 +2430,6 @@
       "type": "FLV",
       "category": "Sports",
       "crawledAt": "2026-12-08T19:49:15.874Z"
-    },
-    {
-      "id": "live-2b062e06e1",
-      "title": "UNIVERSITARIO DE DEPORTES VS ALIANZA LIMA [SERVER 1]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull06.scstream.net/live/stream-9912142_lhd.flv?auth_key=1796762943-0-0-f5fc88ca1d93d48f45eb5ada2d1d4d6b",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:16.101Z"
     },
     {
       "id": "live-b1a1a37aaf",
@@ -2002,16 +2462,6 @@
       "crawledAt": "2026-12-08T19:49:16.735Z"
     },
     {
-      "id": "live-23357082ea",
-      "title": "MILLONARIOS VS DEPORTIVO CALI [SERVER 1]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull.niur.live/live/stream-9912141_lhd.flv?txSecret=504086ef79d86c0ad51d99b2ab985125&txTime=6b18b38f",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:16.851Z"
-    },
-    {
       "id": "live-8c9a252a84",
       "title": "MILLONARIOS VS DEPORTIVO CALI [SERVER 2 - BLV CÁO]",
       "status": "live",
@@ -2030,16 +2480,6 @@
       "type": "FLV",
       "category": "Sports",
       "crawledAt": "2026-12-08T19:49:17.272Z"
-    },
-    {
-      "id": "live-8d45650f14",
-      "title": "MILLONARIOS VS DEPORTIVO CALI [SERVER 4 - ASHAHI]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull06.scstream.net/live/stream-321443_lhd.flv?auth_key=1796762943-0-0-bb630b968323f6366759550a8cd392cc",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:17.480Z"
     },
     {
       "id": "live-232dc47ab4",
@@ -2070,16 +2510,6 @@
       "type": "FLV",
       "category": "Sports",
       "crawledAt": "2026-12-08T19:49:17.897Z"
-    },
-    {
-      "id": "live-d4dfe2fe2e",
-      "title": "AMERICA DE CALI VS ATLETICO BUCARAMANGA [SERVER 1]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull06.scstream.net/live/stream-627318_lhd.flv?auth_key=1796762943-0-0-72a480df8d0a2c28a4448b721ce508b0",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:18.144Z"
     },
     {
       "id": "live-6b89c0604a",
@@ -2132,16 +2562,6 @@
       "crawledAt": "2026-12-08T19:49:19.171Z"
     },
     {
-      "id": "live-50f6558e33",
-      "title": "AMERICA DE CALI VS ATLETICO BUCARAMANGA [SERVER 7 - BLV GIÓ]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull06.scstream.net/live/stream-321443_lhd.flv?auth_key=1796762943-0-0-bb630b968323f6366759550a8cd392cc",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:49:19.379Z"
-    },
-    {
       "id": "live-3152affba2",
       "title": "BARCELONA VS MAN CITY [SERVER 3 - BLV SODA]",
       "status": "live",
@@ -2162,16 +2582,6 @@
       "crawledAt": "2026-12-08T19:50:00.958Z"
     },
     {
-      "id": "live-d84addd62e",
-      "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 1]",
-      "status": "live",
-      "source": "colatv",
-      "streamUrl": "https://live05.wecile.app/live/14830711.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:50:08.652Z"
-    },
-    {
       "id": "live-d4fbae63e2",
       "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 2 - BLV GIÀ LÀNG]",
       "status": "live",
@@ -2180,16 +2590,6 @@
       "type": "HLS",
       "category": "Sports",
       "crawledAt": "2026-12-08T19:50:17.132Z"
-    },
-    {
-      "id": "live-86842d8cd2",
-      "title": "BAYERN MNCHEN VS SLAVIA PRAGUE [SERVER 2 - BLV 7UP]",
-      "status": "live",
-      "source": "colatv",
-      "streamUrl": "https://live05.wecile.app/live/78905744.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:50:35.972Z"
     },
     {
       "id": "live-8531121e9b",
@@ -2292,16 +2692,6 @@
       "crawledAt": "2026-12-08T19:31:41.920Z"
     },
     {
-      "id": "live-01fd63aaf5",
-      "title": "BARCELONA VS MAN CITY [SERVER 2 - SAO LA]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull.niur.live/live/stream-9912140_lhd.flv?txSecret=81f8009ea6ae3d8e7339bd41a6afa43a&txTime=6b18af7a",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:31:43.172Z"
-    },
-    {
       "id": "live-50022422ec",
       "title": "BARCELONA VS MAN CITY [SERVER 4 - A MÂN]",
       "status": "live",
@@ -2350,16 +2740,6 @@
       "type": "FLV",
       "category": "Sports",
       "crawledAt": "2026-12-08T19:31:50.209Z"
-    },
-    {
-      "id": "live-5cbf890acd",
-      "title": "BAYERN MUNICH VS SLAVIA PRAHA [SERVER 5 - BLV A WIN]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull06.scstream.net/live/stream-536185_lhd.flv?auth_key=1796761898-0-0-9967e89846bc97a6d1132fbe791d8349",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:31:50.421Z"
     },
     {
       "id": "live-bf9db73d2a",
@@ -2412,16 +2792,6 @@
       "crawledAt": "2026-12-08T19:31:58.145Z"
     },
     {
-      "id": "live-8270ee0ad9",
-      "title": "ROMA VS SPORTING CP [SERVER 3 - BLV XO]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull.niur.live/live/stream-9912132_lhd.flv?txSecret=98d6ad689b84b2aee6636aeb1b7189c9&txTime=6b18af7a",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:31:58.297Z"
-    },
-    {
       "id": "live-ab07cdf0a3",
       "title": "ROMA VS SPORTING CP [SERVER 4 - BLV BẢY]",
       "status": "live",
@@ -2442,16 +2812,6 @@
       "crawledAt": "2026-12-08T19:31:58.663Z"
     },
     {
-      "id": "live-7ecae59375",
-      "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 2 - NGƯỜI CÁ]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull06.scstream.net/live/stream-9912130_lhd.flv?auth_key=1796761898-0-0-4a477f1f21517aa5902975643de80c95",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:31:59.112Z"
-    },
-    {
       "id": "live-7c457f8f2f",
       "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 3 - KINH VÂN]",
       "status": "live",
@@ -2460,26 +2820,6 @@
       "type": "FLV",
       "category": "Sports",
       "crawledAt": "2026-12-08T19:31:59.365Z"
-    },
-    {
-      "id": "live-a8128d050f",
-      "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 4 - XUÂN SON]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull06.scstream.net/live/stream-501412_lhd.flv?auth_key=1796761898-0-0-f132843b5b1e075bfa61d8d97bd3fe39",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:31:59.648Z"
-    },
-    {
-      "id": "live-066744d77a",
-      "title": "ASTON VILLA VS PARIS SAINT GERMAIN [SERVER 5 - LOKA]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull06.scstream.net/live/stream-9912133_lhd.flv?auth_key=1796761898-0-0-f390aebe1a91067799bb4b34eeff0a7f",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:32:00.168Z"
     },
     {
       "id": "live-f557628d53",
@@ -2512,16 +2852,6 @@
       "crawledAt": "2026-12-08T19:32:06.625Z"
     },
     {
-      "id": "live-df73f9184a",
-      "title": "AEK ATHENS VS GALATASARAY [SERVER 2 - BLV ANH TÀI]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull.niur.live/live/stream-627718_lhd.flv?txSecret=f9b94606cfd604420221ae3342209d1e&txTime=6b18af7a",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:32:07.176Z"
-    },
-    {
       "id": "live-31a88f86e7",
       "title": "REAL CARTAGENA VS ENVIGADO [SERVER 4 - BLV CÁO]",
       "status": "live",
@@ -2530,36 +2860,6 @@
       "type": "FLV",
       "category": "Sports",
       "crawledAt": "2026-12-08T19:32:13.744Z"
-    },
-    {
-      "id": "live-68859f9c8c",
-      "title": "UNIVERSITARIO DE DEPORTES VS ALIANZA LIMA [SERVER 2 - ASHAHI]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull.niur.live/live/stream-9912132_lhd.flv?txSecret=98d6ad689b84b2aee6636aeb1b7189c9&txTime=6b18af7a",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:32:14.073Z"
-    },
-    {
-      "id": "live-1ae29b9bdf",
-      "title": "UNIVERSITARIO DE DEPORTES VS ALIANZA LIMA [SERVER 3 - CHAN ĐÊ]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull.niur.live/live/stream-527384_lhd.flv?txSecret=19b5a9a0c324d46fac48924bd4e9a99c&txTime=6b18af7a",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:32:14.312Z"
-    },
-    {
-      "id": "live-d142ab0c47",
-      "title": "UNIVERSITARIO DE DEPORTES VS ALIANZA LIMA [SERVER 4 - BLV YONE]",
-      "status": "live",
-      "source": "socolive",
-      "streamUrl": "https://pull.niur.live/live/stream-9912141_lhd.flv?txSecret=7430dfafc5995db011f037794f6af092&txTime=6b18af7a",
-      "type": "FLV",
-      "category": "Sports",
-      "crawledAt": "2026-12-08T19:32:14.612Z"
     },
     {
       "id": "live-0251a79ed0",
