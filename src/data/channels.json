@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:48:25.507Z",
+  "updatedAt": "2026-12-09T17:58:13.497Z",
   "channels": [
     {
       "id": "live-0ab4c4490c",
@@ -9,7 +9,7 @@
       "streamUrl": "https://sportsframe.me/a/germany-all-stars-vs-brazil-all-stars-stream-1",
       "type": "IFRAME",
       "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.813Z"
+      "crawledAt": "2026-12-09T17:55:14.303Z"
     },
     {
       "id": "live-e786398167",
@@ -19,7 +19,7 @@
       "streamUrl": "https://sportsframe.me/a/germany-all-stars-vs-brazil-all-stars-stream-2",
       "type": "IFRAME",
       "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.824Z"
+      "crawledAt": "2026-12-09T17:55:14.330Z"
     },
     {
       "id": "live-483a234a42",
@@ -29,7 +29,7 @@
       "streamUrl": "https://sportsframe.me/a/germany-all-stars-vs-brazil-all-stars-stream-3",
       "type": "IFRAME",
       "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.825Z"
+      "crawledAt": "2026-12-09T17:55:14.330Z"
     },
     {
       "id": "live-bf1ea01f8f",
@@ -39,7 +39,7 @@
       "streamUrl": "https://sportsframe.me/a/trabzonspor-vs-rytas-stream-1",
       "type": "IFRAME",
       "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.825Z"
+      "crawledAt": "2026-12-09T17:55:14.331Z"
     },
     {
       "id": "live-40dafb3067",
@@ -49,7 +49,7 @@
       "streamUrl": "https://sportsframe.me/a/trabzonspor-vs-rytas-stream-2",
       "type": "IFRAME",
       "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.826Z"
+      "crawledAt": "2026-12-09T17:55:14.331Z"
     },
     {
       "id": "live-038dc32cd4",
@@ -59,7 +59,7 @@
       "streamUrl": "https://sportsframe.me/a/trabzonspor-vs-rytas-stream-3",
       "type": "IFRAME",
       "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.826Z"
+      "crawledAt": "2026-12-09T17:55:14.331Z"
     },
     {
       "id": "live-8c60e67a03",
@@ -69,7 +69,7 @@
       "streamUrl": "https://sportsframe.me/a/rigas-zelli-vs-rostock-stream-1",
       "type": "IFRAME",
       "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.826Z"
+      "crawledAt": "2026-12-09T17:55:14.334Z"
     },
     {
       "id": "live-7a425880d9",
@@ -79,27 +79,747 @@
       "streamUrl": "https://sportsframe.me/a/rigas-zelli-vs-rostock-stream-2",
       "type": "IFRAME",
       "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.827Z"
+      "crawledAt": "2026-12-09T17:55:14.334Z"
     },
     {
-      "id": "live-97753e4b21",
-      "title": "AL ZAWRAA VS QATAR [SERVER 1 - STREAM 1]",
+      "id": "live-eafb9ebdb6",
+      "title": "SHAB HADRAMAUT VS NEOM [SERVER 1 - STREAM 1]",
       "status": "live",
       "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/al-zawraa-vs-qatar-sc-stream-1",
+      "streamUrl": "https://sportsframe.me/a/shab-hadramaut-vs-neom-sc-stream-1",
       "type": "IFRAME",
       "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.827Z"
+      "crawledAt": "2026-12-09T17:55:14.335Z"
     },
     {
-      "id": "live-835bf19b3f",
-      "title": "AL ZAWRAA VS QATAR [SERVER 2 - STREAM 2]",
+      "id": "live-4a636338e7",
+      "title": "SHAB HADRAMAUT VS NEOM [SERVER 2 - STREAM 2]",
       "status": "live",
       "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/al-zawraa-vs-qatar-sc-stream-2",
+      "streamUrl": "https://sportsframe.me/a/shab-hadramaut-vs-neom-sc-stream-2",
       "type": "IFRAME",
       "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.827Z"
+      "crawledAt": "2026-12-09T17:55:14.335Z"
+    },
+    {
+      "id": "live-af656e910e",
+      "title": "REAL BETIS VS. COMO SERVER 1 [HD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-09/bet-como",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.335Z"
+    },
+    {
+      "id": "live-556605649a",
+      "title": "REAL BETIS VS. COMO SERVER 2 [SD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-09/bet-como_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.335Z"
+    },
+    {
+      "id": "live-35cb22d1db",
+      "title": "SLOVAN BRATISLAVA VS. SHAKHTAR DONETSK SERVER 1 [HD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-09/slb-shk",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.335Z"
+    },
+    {
+      "id": "live-34f3bce9cc",
+      "title": "SLOVAN BRATISLAVA VS. SHAKHTAR DONETSK SERVER 2 [SD | STAN SPORT]",
+      "status": "live",
+      "source": "ppvstreams",
+      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-09/slb-shk_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.336Z"
+    },
+    {
+      "id": "live-6cb24bf93b",
+      "title": "NFL NETWORK SERVER 1 [HD | NFL NETWORK (ESPN)]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/nfl-network",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.336Z"
+    },
+    {
+      "id": "live-6dd623b681",
+      "title": "NFL NETWORK SERVER 2 [SD | NFL NETWORK (ESPN)]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/nfl-network_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.336Z"
+    },
+    {
+      "id": "live-248365fba2",
+      "title": "FOX FOOTY SERVER 1 [HD | KAYO]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-fox-footy",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.336Z"
+    },
+    {
+      "id": "live-ad0364ca32",
+      "title": "FOX FOOTY SERVER 2 [SD | KAYO]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-fox-footy_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.336Z"
+    },
+    {
+      "id": "live-45fdb764eb",
+      "title": "WILLOW SERVER 1 [HD | WILLOW]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-willow",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.336Z"
+    },
+    {
+      "id": "live-ad1063b18c",
+      "title": "WILLOW SERVER 2 [SD | WILLOW]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-willow_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.337Z"
+    },
+    {
+      "id": "live-0d08d7584e",
+      "title": "WILLOW SERVER 3 [HD | WILLOW 2]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-willow-2",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.337Z"
+    },
+    {
+      "id": "live-e751b147cf",
+      "title": "WILLOW SERVER 4 [SD | WILLOW 2]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-willow-2_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.337Z"
+    },
+    {
+      "id": "live-ff5cc2c800",
+      "title": "WILLOW SERVER 5 [HD | WILLOW SPORTS]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-willow-sports",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.337Z"
+    },
+    {
+      "id": "live-55780e7935",
+      "title": "WILLOW SERVER 6 [SD | WILLOW SPORTS]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-willow-sports_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.337Z"
+    },
+    {
+      "id": "live-3871cfc2a1",
+      "title": "FOX CRICKET SERVER 1 [HD | KAYO]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-fox-cricket",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.337Z"
+    },
+    {
+      "id": "live-ada3944b79",
+      "title": "FOX CRICKET SERVER 2 [SD | KAYO]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-fox-cricket_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.338Z"
+    },
+    {
+      "id": "live-74ff7a0d5c",
+      "title": "NHL NETWORK SERVER 1 [HD | NHL NETWORK]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/nhl-network-29780",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.338Z"
+    },
+    {
+      "id": "live-a197d1f683",
+      "title": "NHL NETWORK SERVER 2 [SD | NHL NETWORK]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/nhl-network-29780_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.338Z"
+    },
+    {
+      "id": "live-351f0f8316",
+      "title": "FOX LEAGUE SERVER 1 [HD | KAYO]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-fox-league",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.338Z"
+    },
+    {
+      "id": "live-26de88c6b5",
+      "title": "FOX LEAGUE SERVER 2 [SD | KAYO]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-fox-league_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.338Z"
+    },
+    {
+      "id": "live-f84821fbaf",
+      "title": "TENNIS CHANNEL SERVER 1 [HD | TENNIS CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/tennis-channel",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.338Z"
+    },
+    {
+      "id": "live-5213fca0dd",
+      "title": "TENNIS CHANNEL SERVER 2 [SD | TENNIS CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/tennis-channel_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.339Z"
+    },
+    {
+      "id": "live-6b7fad9faf",
+      "title": "24/7 SOUTH PARK SERVER 1 [HD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-south-park",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.339Z"
+    },
+    {
+      "id": "live-88394c1720",
+      "title": "24/7 SOUTH PARK SERVER 2 [SD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-south-park_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.339Z"
+    },
+    {
+      "id": "live-575b4e0e31",
+      "title": "24/7 COWS SERVER 1 [HD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-cows",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.339Z"
+    },
+    {
+      "id": "live-992b3b0b63",
+      "title": "24/7 COWS SERVER 2 [SD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-cows_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.339Z"
+    },
+    {
+      "id": "live-b67896d88e",
+      "title": "24/7 FAMILY GUY SERVER 1 [HD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-family-guy",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.339Z"
+    },
+    {
+      "id": "live-e6bd0565a6",
+      "title": "24/7 FAMILY GUY SERVER 2 [SD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-family-guy_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.340Z"
+    },
+    {
+      "id": "live-768f00de64",
+      "title": "24/7 THE SIMPSONS SERVER 1 [HD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-the-simpsons",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.340Z"
+    },
+    {
+      "id": "live-019232c3b9",
+      "title": "24/7 THE SIMPSONS SERVER 2 [SD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-the-simpsons_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.340Z"
+    },
+    {
+      "id": "live-aeabec081d",
+      "title": "24/7 SPONGEBOB SQUAREPANTS SERVER 1 [HD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-spongebob-squarepants",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.340Z"
+    },
+    {
+      "id": "live-8b59a67207",
+      "title": "24/7 SPONGEBOB SQUAREPANTS SERVER 2 [SD | 24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/247-spongebob-squarepants_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.341Z"
+    },
+    {
+      "id": "live-b5c26b2629",
+      "title": "RALLY TV SERVER 1 [24/7 CHANNEL]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/rally-tv",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.341Z"
+    },
+    {
+      "id": "live-0ae80d18b3",
+      "title": "CNN SERVER 1 [HD | CNN]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/cnn-31729",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.341Z"
+    },
+    {
+      "id": "live-c37b0c440e",
+      "title": "CNN SERVER 2 [SD | CNN]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/cnn-31729_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.341Z"
+    },
+    {
+      "id": "live-ac2ad0e8f9",
+      "title": "FOX NEWS SERVER 1 [HD | FOX NEWS]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/fox-news-31730",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.344Z"
+    },
+    {
+      "id": "live-1b2e7f5626",
+      "title": "FOX NEWS SERVER 2 [SD | FOX NEWS]",
+      "status": "live",
+      "source": "sportontv",
+      "streamUrl": "https://taifood-blog.asia/embed/fox-news-31730_540p",
+      "type": "IFRAME",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:14.345Z"
+    },
+    {
+      "id": "live-cc1a6e5b3d",
+      "title": "REAL BETIS VS COMO [SERVER 1 - HD]",
+      "status": "live",
+      "source": "90minutes",
+      "streamUrl": "https://messi.damitv.st/live-hls/channel/ucl/2026-12-09/bet-como/playlist.m3u8?tk=HOXFdaewsEsH-ppGqTRBHg&e=1796882059",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:16.862Z"
+    },
+    {
+      "id": "live-525a369b2c",
+      "title": "SLOVAN BRATISLAVA VS SHAKHTAR DONETSK [SERVER 1 - HD]",
+      "status": "live",
+      "source": "90minutes",
+      "streamUrl": "https://messi.damitv.st/live-hls/channel/ucl/2026-12-09/slb-shk/playlist.m3u8?tk=HOXFdaewsEsH-ppGqTRBHg&e=1796882059",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:55:18.097Z"
+    },
+    {
+      "id": "live-48d14b62d8",
+      "title": "REAL BETIS VS COMO",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xXSLbc2NM9Dd9_md.m3u8?txSecret=c739330cce906ba1bd8fbd316f21e4ea&txTime=6B199761&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:05.998Z"
+    },
+    {
+      "id": "live-1ed08fb534",
+      "title": "SLOVAN BRATISLAVA VS SHAKHTAR DONETSK",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xYBACCYkw4iRM.m3u8?txSecret=631e8b56d121e8309d526045114d1eb9&txTime=6B199762&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:06.453Z"
+    },
+    {
+      "id": "live-376fe2c8fe",
+      "title": "AL RAYYAN VS AL TAAWOUN",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4TBk8VeDsFCYaK.m3u8?txSecret=276fb94729b430a701a5670d2064230b&txTime=6B199763&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:06.856Z"
+    },
+    {
+      "id": "live-f38fe7b0d8",
+      "title": "AL NAHDA VS AL FAISALY AMMAN",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4TBjyKjwF9GmTM.m3u8?txSecret=f350ad271854024a2389681a00a20b95&txTime=6B199763&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:07.186Z"
+    },
+    {
+      "id": "live-1a8a3cb15f",
+      "title": "AL WAHDA UAE VS NASAF QARSHI",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4TAyUkckerF78s.m3u8?txSecret=92e765c21b851ab6b3673d3df2579355&txTime=6B199763&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:07.856Z"
+    },
+    {
+      "id": "live-71358ef783",
+      "title": "AL KHALDIYA VS AL KUWAIT",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4TBjdhD2QdL3zw.m3u8?txSecret=bb28552330054a792906fdaa4a4870bf&txTime=6B199764&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:08.237Z"
+    },
+    {
+      "id": "live-a157ea2289",
+      "title": "PALMEIRAS SP VS TOLUCA",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/sd-6Mxk4S4Bk3fp3T3Eis.m3u8?txSecret=5628d45142e092bf9c73a1c69ce69893&txTime=6B199765&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:09.133Z"
+    },
+    {
+      "id": "live-26481d4c07",
+      "title": "AL ZAWRAA VS QATAR",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/sd-6MxjJws8QxgmiHLK8B.m3u8?txSecret=05a1eaad2d03faf83a05c5d6e3fab681&txTime=6B199766&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:09.721Z"
+    },
+    {
+      "id": "live-5c9e24432e",
+      "title": "BENFICA U19 VS DINAMO ZAGREB U19",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/sd-6Mxjof2pxEKQgJSg3y.m3u8?txSecret=786745ebf904673eed35c64658e03537&txTime=6B199766&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:10.633Z"
+    },
+    {
+      "id": "live-2d5146ab0c",
+      "title": "LASK LINZ VS FENERBAHCE",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xXRfq7T1Yzhhy.m3u8?txSecret=28ccf1b64d3b429489a422873710fc62&txTime=6B199767&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:11.090Z"
+    },
+    {
+      "id": "live-57b43bfb3a",
+      "title": "PSV EINDHOVEN VS ATLETICO MADRID",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xXRqXnTpNVJyV.m3u8?txSecret=8a578d7ddcec29f8534eeeba725aeed7&txTime=6B199767&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:11.931Z"
+    },
+    {
+      "id": "live-cb15ccb7ff",
+      "title": "LENS VS BODO GLIMT",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xXRfyuNVUJNKZ.m3u8?txSecret=4106f9005af4e2e242e563b44d7df72e&txTime=6B199768&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:12.785Z"
+    },
+    {
+      "id": "live-06ffa8ae18",
+      "title": "ARSENAL VS REAL MADRID",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/sd-6Mxj4xWggC4ayq9MGB.m3u8?txSecret=cade4235ec86256dab15659be1b0c1a5&txTime=6B199769&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:13.105Z"
+    },
+    {
+      "id": "live-140c82005b",
+      "title": "BORUSSIA DORTMUND VS INTER",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xXSB5vQuvnC87.m3u8?txSecret=9d8a20645e0d76c5971f93f4d9f9ba56&txTime=6B199769&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:13.490Z"
+    },
+    {
+      "id": "live-a44a31d6c2",
+      "title": "LIVERPOOL VS PORTO",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xXRW6ExLFgBHZ.m3u8?txSecret=85feb56efe9d9c71dd496675342e67c4&txTime=6B19976A&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:14.140Z"
+    },
+    {
+      "id": "live-7d5db7310a",
+      "title": "ANDERLECHT VS TSG HOFFENHEIM",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxip8HL6cRSH5LnLf.m3u8?txSecret=9d761b4f836c5ef30972ea059c6dbde0&txTime=6B19976B&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:15.488Z"
+    },
+    {
+      "id": "live-e1fe1e2f8a",
+      "title": "MARSEILLE VS CELTA",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxip8J4v22ZKG8hNP.m3u8?txSecret=689c368dd93ebc81745b0af791f2cc5f&txTime=6B19976C&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:15.852Z"
+    },
+    {
+      "id": "live-ab4b675d7f",
+      "title": "JAGIELLONIA BIALYSTOK VS CRYSTAL PALACE",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxip8HKm8gSvUhjVq.m3u8?txSecret=5f8654638eb4fa13c7d149feff1d29ad&txTime=6B19976C&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:16.426Z"
+    },
+    {
+      "id": "live-799fe4bb51",
+      "title": "HAPOEL BEER SHEVA VS JUVENTUS",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxip8HKG74NEysk15.m3u8?txSecret=f4a568cefc2d757bc73b560d06190b40&txTime=6B19976D&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:16.750Z"
+    },
+    {
+      "id": "live-f7af169937",
+      "title": "VFB STUTTGART VS LOSC LILLE",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xYAVEia3jncjh.m3u8?txSecret=a9416500b7fa0408afc8146bab866399&txTime=6B199770&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:20.654Z"
+    },
+    {
+      "id": "live-3f5924c71a",
+      "title": "RAYO VALLECANO VS ATHLETIC BILBAO",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6MweaGxUNJxs4VSGjR.m3u8?txSecret=af63877e122bb9a44eb6d262380ebbbe&txTime=6B199771&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:21.306Z"
+    },
+    {
+      "id": "live-0141ae1001",
+      "title": "AZ ALKMAAR VS STURM GRAZ",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxip8HL6CF9hoFheo.m3u8?txSecret=d1bc405c21a2d8fda87a323e72a6869e&txTime=6B199773&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:23.013Z"
+    },
+    {
+      "id": "live-042dd11a7a",
+      "title": "NK PUBLIKUM CELJE VS OLYMPIACOS PIRAEUS",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxip8HLRdnfBv4qLj.m3u8?txSecret=aeca39b733f6282d382ce5aef10a6f90&txTime=6B199773&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:23.606Z"
+    },
+    {
+      "id": "live-02b6ff0303",
+      "title": "ARARAT ARMENIA VS NEC NIJMEGEN",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxip8HL6gpQ22zceT.m3u8?txSecret=043d461e1746063911bdedf1c77eb4f6&txTime=6B199774&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:24.449Z"
+    },
+    {
+      "id": "live-cc61911a73",
+      "title": "STADE RENNAIS VS DINAMO ZAGREB",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxip8J4Ewx8zdNrE3.m3u8?txSecret=6a568eca6bcb128ae75c56fe52df95a1&txTime=6B199775&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:25.269Z"
+    },
+    {
+      "id": "live-f7c0efab12",
+      "title": "OMONIA NICOSIA VS CELTIC",
+      "status": "live",
+      "source": "camel1",
+      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxip8J5Fgkx2FuKyh.m3u8?txSecret=3cd44e2e2f9151ce70c9427bb1513d2f&txTime=6B199775&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:25.629Z"
+    },
+    {
+      "id": "live-628abf6462",
+      "title": "REAL BETIS VS CALCIO COMO [SERVER 1 - BLV MONSTER]",
+      "status": "live",
+      "source": "xoilac",
+      "streamUrl": "https://live05.yefpwmc.app/live/75915087_tsc.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:27.638Z"
+    },
+    {
+      "id": "live-8ab87f0c40",
+      "title": "SLOVAN BRATISLAVA VS SHAKHTAR DONETSK [SERVER 1 - BLV STING]",
+      "status": "live",
+      "source": "xoilac",
+      "streamUrl": "https://live05.yefpwmc.app/live/14707124_tsc.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:27.799Z"
+    },
+    {
+      "id": "live-b3bc2c3e6b",
+      "title": "PALMEIRAS VS TOLUCA [SERVER 1 - BLV GIÀ LÀNG]",
+      "status": "live",
+      "source": "xoilac",
+      "streamUrl": "https://live05.yefpwmc.app/live/14830711_tsc.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:27.907Z"
+    },
+    {
+      "id": "live-01e9cafb87",
+      "title": "AL RAYYAN VS AL TAAWOUN [SERVER 1 - BLV 7UP]",
+      "status": "live",
+      "source": "xoilac",
+      "streamUrl": "https://live05.yefpwmc.app/live/78905744_tsc.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:40.338Z"
+    },
+    {
+      "id": "live-186b2d9477",
+      "title": "AL KHALDIYA VS AL KUWAIT [SERVER 1 - BLV AQUA]",
+      "status": "live",
+      "source": "xoilac",
+      "streamUrl": "https://live05.yefpwmc.app/live/18812304_tsc.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:40.485Z"
+    },
+    {
+      "id": "live-3bab86215b",
+      "title": "AL ZAWRAA VS QATAR [SERVER 1 - BLV SAMURAI]",
+      "status": "live",
+      "source": "xoilac",
+      "streamUrl": "https://live05.yefpwmc.app/live/07808742_tsc.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:47.486Z"
+    },
+    {
+      "id": "live-7a0d47991f",
+      "title": "ZAMALEK VS EL MASRY [SERVER 1 - BLV BÍ ĐAO]",
+      "status": "live",
+      "source": "xoilac",
+      "streamUrl": "https://live05.yefpwmc.app/live/99121525_tsc.m3u8",
+      "type": "HLS",
+      "category": "Sports",
+      "crawledAt": "2026-12-09T17:56:54.761Z"
     },
     {
       "id": "live-869c704182",
@@ -112,626 +832,6 @@
       "crawledAt": "2026-12-09T17:44:55.828Z"
     },
     {
-      "id": "live-eafb9ebdb6",
-      "title": "SHAB HADRAMAUT VS NEOM [SERVER 1 - STREAM 1]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/shab-hadramaut-vs-neom-sc-stream-1",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.828Z"
-    },
-    {
-      "id": "live-4a636338e7",
-      "title": "SHAB HADRAMAUT VS NEOM [SERVER 2 - STREAM 2]",
-      "status": "live",
-      "source": "livelive24",
-      "streamUrl": "https://sportsframe.me/a/shab-hadramaut-vs-neom-sc-stream-2",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.829Z"
-    },
-    {
-      "id": "live-af656e910e",
-      "title": "REAL BETIS VS. COMO SERVER 1 [HD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-09/bet-como",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.829Z"
-    },
-    {
-      "id": "live-556605649a",
-      "title": "REAL BETIS VS. COMO SERVER 2 [SD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-09/bet-como_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.829Z"
-    },
-    {
-      "id": "live-35cb22d1db",
-      "title": "SLOVAN BRATISLAVA VS. SHAKHTAR DONETSK SERVER 1 [HD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-09/slb-shk",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.829Z"
-    },
-    {
-      "id": "live-34f3bce9cc",
-      "title": "SLOVAN BRATISLAVA VS. SHAKHTAR DONETSK SERVER 2 [SD | STAN SPORT]",
-      "status": "live",
-      "source": "ppvstreams",
-      "streamUrl": "https://taifood-blog.asia/embed/ucl/2026-12-09/slb-shk_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.830Z"
-    },
-    {
-      "id": "live-6cb24bf93b",
-      "title": "NFL NETWORK SERVER 1 [HD | NFL NETWORK (ESPN)]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/nfl-network",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.830Z"
-    },
-    {
-      "id": "live-6dd623b681",
-      "title": "NFL NETWORK SERVER 2 [SD | NFL NETWORK (ESPN)]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/nfl-network_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.830Z"
-    },
-    {
-      "id": "live-248365fba2",
-      "title": "FOX FOOTY SERVER 1 [HD | KAYO]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-fox-footy",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.831Z"
-    },
-    {
-      "id": "live-ad0364ca32",
-      "title": "FOX FOOTY SERVER 2 [SD | KAYO]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-fox-footy_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.831Z"
-    },
-    {
-      "id": "live-45fdb764eb",
-      "title": "WILLOW SERVER 1 [HD | WILLOW]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-willow",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.831Z"
-    },
-    {
-      "id": "live-ad1063b18c",
-      "title": "WILLOW SERVER 2 [SD | WILLOW]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-willow_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.832Z"
-    },
-    {
-      "id": "live-0d08d7584e",
-      "title": "WILLOW SERVER 3 [HD | WILLOW 2]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-willow-2",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.832Z"
-    },
-    {
-      "id": "live-e751b147cf",
-      "title": "WILLOW SERVER 4 [SD | WILLOW 2]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-willow-2_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.833Z"
-    },
-    {
-      "id": "live-ff5cc2c800",
-      "title": "WILLOW SERVER 5 [HD | WILLOW SPORTS]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-willow-sports",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.833Z"
-    },
-    {
-      "id": "live-55780e7935",
-      "title": "WILLOW SERVER 6 [SD | WILLOW SPORTS]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-willow-sports_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.833Z"
-    },
-    {
-      "id": "live-3871cfc2a1",
-      "title": "FOX CRICKET SERVER 1 [HD | KAYO]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-fox-cricket",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.834Z"
-    },
-    {
-      "id": "live-ada3944b79",
-      "title": "FOX CRICKET SERVER 2 [SD | KAYO]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-fox-cricket_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.834Z"
-    },
-    {
-      "id": "live-74ff7a0d5c",
-      "title": "NHL NETWORK SERVER 1 [HD | NHL NETWORK]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/nhl-network-29780",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.835Z"
-    },
-    {
-      "id": "live-a197d1f683",
-      "title": "NHL NETWORK SERVER 2 [SD | NHL NETWORK]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/nhl-network-29780_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.835Z"
-    },
-    {
-      "id": "live-351f0f8316",
-      "title": "FOX LEAGUE SERVER 1 [HD | KAYO]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-fox-league",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.836Z"
-    },
-    {
-      "id": "live-26de88c6b5",
-      "title": "FOX LEAGUE SERVER 2 [SD | KAYO]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-fox-league_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.837Z"
-    },
-    {
-      "id": "live-f84821fbaf",
-      "title": "TENNIS CHANNEL SERVER 1 [HD | TENNIS CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/tennis-channel",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.838Z"
-    },
-    {
-      "id": "live-5213fca0dd",
-      "title": "TENNIS CHANNEL SERVER 2 [SD | TENNIS CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/tennis-channel_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.838Z"
-    },
-    {
-      "id": "live-6b7fad9faf",
-      "title": "24/7 SOUTH PARK SERVER 1 [HD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-south-park",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.839Z"
-    },
-    {
-      "id": "live-88394c1720",
-      "title": "24/7 SOUTH PARK SERVER 2 [SD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-south-park_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.839Z"
-    },
-    {
-      "id": "live-575b4e0e31",
-      "title": "24/7 COWS SERVER 1 [HD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-cows",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.840Z"
-    },
-    {
-      "id": "live-992b3b0b63",
-      "title": "24/7 COWS SERVER 2 [SD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-cows_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.841Z"
-    },
-    {
-      "id": "live-b67896d88e",
-      "title": "24/7 FAMILY GUY SERVER 1 [HD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-family-guy",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.841Z"
-    },
-    {
-      "id": "live-e6bd0565a6",
-      "title": "24/7 FAMILY GUY SERVER 2 [SD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-family-guy_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.842Z"
-    },
-    {
-      "id": "live-768f00de64",
-      "title": "24/7 THE SIMPSONS SERVER 1 [HD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-the-simpsons",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.842Z"
-    },
-    {
-      "id": "live-019232c3b9",
-      "title": "24/7 THE SIMPSONS SERVER 2 [SD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-the-simpsons_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.844Z"
-    },
-    {
-      "id": "live-aeabec081d",
-      "title": "24/7 SPONGEBOB SQUAREPANTS SERVER 1 [HD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-spongebob-squarepants",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.844Z"
-    },
-    {
-      "id": "live-8b59a67207",
-      "title": "24/7 SPONGEBOB SQUAREPANTS SERVER 2 [SD | 24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/247-spongebob-squarepants_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.844Z"
-    },
-    {
-      "id": "live-b5c26b2629",
-      "title": "RALLY TV SERVER 1 [24/7 CHANNEL]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/rally-tv",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.845Z"
-    },
-    {
-      "id": "live-0ae80d18b3",
-      "title": "CNN SERVER 1 [HD | CNN]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/cnn-31729",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.845Z"
-    },
-    {
-      "id": "live-c37b0c440e",
-      "title": "CNN SERVER 2 [SD | CNN]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/cnn-31729_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.845Z"
-    },
-    {
-      "id": "live-ac2ad0e8f9",
-      "title": "FOX NEWS SERVER 1 [HD | FOX NEWS]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/fox-news-31730",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.853Z"
-    },
-    {
-      "id": "live-1b2e7f5626",
-      "title": "FOX NEWS SERVER 2 [SD | FOX NEWS]",
-      "status": "live",
-      "source": "sportontv",
-      "streamUrl": "https://taifood-blog.asia/embed/fox-news-31730_540p",
-      "type": "IFRAME",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:44:55.854Z"
-    },
-    {
-      "id": "live-376fe2c8fe",
-      "title": "AL RAYYAN VS AL TAAWOUN",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4TBk8VeDsFCYaK.m3u8?txSecret=f39e77c5a8067a2dfb539a07d74af3ee&txTime=6B1994EF&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:45:40.441Z"
-    },
-    {
-      "id": "live-f38fe7b0d8",
-      "title": "AL NAHDA VS AL FAISALY AMMAN",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4TBjyKjwF9GmTM.m3u8?txSecret=3844114a19689c0b6037781b447e0968&txTime=6B1994F1&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:45:40.778Z"
-    },
-    {
-      "id": "live-1a8a3cb15f",
-      "title": "AL WAHDA UAE VS NASAF QARSHI",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4TAyUkckerF78s.m3u8?txSecret=a035374af537fc49d766726e266d7448&txTime=6B1994F1&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:45:41.090Z"
-    },
-    {
-      "id": "live-71358ef783",
-      "title": "AL KHALDIYA VS AL KUWAIT",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4TBjdhD2QdL3zw.m3u8?txSecret=d5d7d3629b5cc7af9e497008c0d6328d&txTime=6B1994F1&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:45:41.419Z"
-    },
-    {
-      "id": "live-a157ea2289",
-      "title": "PALMEIRAS SP VS TOLUCA",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/sd-6Mxk4S4Bk3fp3T3Eis.m3u8?txSecret=53e02afb09cf21210f4c2e1e0dca1be0&txTime=6B1994F2&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:45:41.749Z"
-    },
-    {
-      "id": "live-1ed08fb534",
-      "title": "SLOVAN BRATISLAVA VS SHAKHTAR DONETSK",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xYBACCYkw4iRM.m3u8?txSecret=178c1dec38d88ed96fd7e7dcf80a4fc0&txTime=6B1994F2&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:45:42.090Z"
-    },
-    {
-      "id": "live-26481d4c07",
-      "title": "AL ZAWRAA VS QATAR",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/sd-6MxjJws8QxgmiHLK8B.m3u8?txSecret=85ea5db58d69dcf0a933955a7a106173&txTime=6B1994F2&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:45:42.427Z"
-    },
-    {
-      "id": "live-5c9e24432e",
-      "title": "BENFICA U19 VS DINAMO ZAGREB U19",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/sd-6Mxjof2pxEKQgJSg3y.m3u8?txSecret=282cc993ce2261fe220fd564ec78ff28&txTime=6B1994F3&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:45:43.049Z"
-    },
-    {
-      "id": "live-48d14b62d8",
-      "title": "REAL BETIS VS COMO",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xXSLbc2NM9Dd9.m3u8?txSecret=ea400981e32fdcd40e0c0063b0839091&txTime=6B1994F3&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:45:43.417Z"
-    },
-    {
-      "id": "live-2d5146ab0c",
-      "title": "LASK LINZ VS FENERBAHCE",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xXRfq7T1Yzhhy.m3u8?txSecret=8e7ad2c3a1ed37aaec21447c82395606&txTime=6B1994F4&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:45:43.765Z"
-    },
-    {
-      "id": "live-57b43bfb3a",
-      "title": "PSV EINDHOVEN VS ATLETICO MADRID",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xXRqXnTpNVJyV.m3u8?txSecret=a86df73e6c5fb3e0e68f02c13e65b9be&txTime=6B1994F4&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:45:44.102Z"
-    },
-    {
-      "id": "live-cb15ccb7ff",
-      "title": "LENS VS BODO GLIMT",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xXRfyuNVUJNKZ.m3u8?txSecret=907f7e9cd5bbe4f9d2277421ba8ac9ab&txTime=6B1994F4&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:45:44.425Z"
-    },
-    {
-      "id": "live-06ffa8ae18",
-      "title": "ARSENAL VS REAL MADRID",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/sd-6Mxj4xWggC4ayq9MGB.m3u8?txSecret=d7d29c10d8de521916621216857ae5b3&txTime=6B1994F5&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:45:44.737Z"
-    },
-    {
-      "id": "live-140c82005b",
-      "title": "BORUSSIA DORTMUND VS INTER",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xXSB5vQuvnC87.m3u8?txSecret=b17991d332cae8fefa5c5912b290b44b&txTime=6B1994F5&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:45:45.049Z"
-    },
-    {
-      "id": "live-a44a31d6c2",
-      "title": "LIVERPOOL VS PORTO",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xXRW6ExLFgBHZ.m3u8?txSecret=5ad79642713dab41c62afe80a678bbd5&txTime=6B1994F5&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:45:45.363Z"
-    },
-    {
-      "id": "live-f7af169937",
-      "title": "VFB STUTTGART VS LOSC LILLE",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6Mxj4xYAVEia3jncjh.m3u8?txSecret=c9b52029b5e27850cf35868ae1f580ad&txTime=6B1994F8&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:45:47.711Z"
-    },
-    {
-      "id": "live-3f5924c71a",
-      "title": "RAYO VALLECANO VS ATHLETIC BILBAO",
-      "status": "live",
-      "source": "camel1",
-      "streamUrl": "https://liveplay1.camel4.live/live/hd-en-6MweaGxUNJxs4VSGjR.m3u8?txSecret=fcc54595a5ff069c2c754853de5f6598&txTime=6B1994F8&lat=9000&auth=f8b1476062fb1620599b418fcd0508e6",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:45:48.023Z"
-    },
-    {
-      "id": "live-a0bf4ec219",
-      "title": "REAL BETIS VS CALCIO COMO [SERVER 1]",
-      "status": "live",
-      "source": "colatv",
-      "streamUrl": "https://live05.wecile.app/live/75915087.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:46:03.354Z"
-    },
-    {
-      "id": "live-2b50739946",
-      "title": "PALMEIRAS VS TOLUCA [SERVER 1]",
-      "status": "live",
-      "source": "colatv",
-      "streamUrl": "https://live05.wecile.app/live/14830711.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:46:33.876Z"
-    },
-    {
-      "id": "live-a1944f4a72",
-      "title": "AL NAHDA VS AL FAISALY AMMAN [SERVER 1]",
-      "status": "live",
-      "source": "colatv",
-      "streamUrl": "https://live05.wecile.app/live/08552895.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:46:57.129Z"
-    },
-    {
-      "id": "live-628abf6462",
-      "title": "REAL BETIS VS CALCIO COMO [SERVER 1 - BLV MONSTER]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/75915087_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:47:05.806Z"
-    },
-    {
-      "id": "live-8ab87f0c40",
-      "title": "SLOVAN BRATISLAVA VS SHAKHTAR DONETSK [SERVER 1 - BLV STING]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/14707124_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:47:05.959Z"
-    },
-    {
-      "id": "live-b3bc2c3e6b",
-      "title": "PALMEIRAS VS TOLUCA [SERVER 1 - BLV GIÀ LÀNG]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/14830711_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:47:06.052Z"
-    },
-    {
       "id": "live-476a7d96e1",
       "title": "AL NAHDA VS AL FAISALY AMMAN [SERVER 1 - BLV C2]",
       "status": "live",
@@ -740,86 +840,6 @@
       "type": "HLS",
       "category": "Sports",
       "crawledAt": "2026-12-09T17:47:06.215Z"
-    },
-    {
-      "id": "live-61c00bf508",
-      "title": "AL WAHDA VS NASAF QARSHI [SERVER 1 - BLV HỔ VẰN]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/07428422_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:47:06.335Z"
-    },
-    {
-      "id": "live-01e9cafb87",
-      "title": "AL RAYYAN VS AL TAAWOUN [SERVER 1 - BLV 7UP]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/78905744_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:47:06.442Z"
-    },
-    {
-      "id": "live-186b2d9477",
-      "title": "AL KHALDIYA VS AL KUWAIT [SERVER 1 - BLV AQUA]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/18812304_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:47:06.580Z"
-    },
-    {
-      "id": "live-866fa0edcb",
-      "title": "BENFICA U19 VS D. ZAGREB U19 [SERVER 1 - BLV  KHÔNG ĐỘ]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/41943555_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:47:06.767Z"
-    },
-    {
-      "id": "live-3bab86215b",
-      "title": "AL ZAWRAA VS QATAR [SERVER 1 - BLV SAMURAI]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/07808742_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:47:06.877Z"
-    },
-    {
-      "id": "live-f76a600703",
-      "title": "HELLAS VERONA F.C. VS AVELLINO [SERVER 1 - BLV 247]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/90865415_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:47:07.010Z"
-    },
-    {
-      "id": "live-7a0d47991f",
-      "title": "ZAMALEK VS EL MASRY [SERVER 1 - BLV BÍ ĐAO]",
-      "status": "live",
-      "source": "xoilac",
-      "streamUrl": "https://live05.yefpwmc.app/live/99121525_tsc.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:47:07.143Z"
-    },
-    {
-      "id": "live-d20f89f56d",
-      "title": "PALMEIRAS VS TOLUCA [SERVER 2 - BLV GIÀ LÀNG]",
-      "status": "live",
-      "source": "colatv",
-      "streamUrl": "https://live05.wecile.app/live/14830711.m3u8",
-      "type": "HLS",
-      "category": "Sports",
-      "crawledAt": "2026-12-09T17:28:36.783Z"
     }
   ]
 }
